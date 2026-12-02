@@ -1,0 +1,112 @@
+# Domain model — property graph
+#
+# Human-readable mirror of what `wcm/graph.py` materialises into SQLite.
+# Node ids are `type.lower():key`, e.g. `student:wx_u001`, `challenge:C5`.
+# Change this file and wcm/graph.py together; `python -m wcm.cli graph` will
+# show you the node/edge counts the build actually produced.
+
+version: 1
+graph: class_management
+namespace: https://elite20.example/ontology/class-management#
+
+nodes:
+  Student:
+    key: wechat_id
+    properties:
+      student_id: string        # S01..S20
+      nickname: string
+      major: string
+      skill_tags: [string]
+      enrollment_date: date
+  Challenge:
+    key: challenge_id
+    properties:
+      name_cn: string
+      name_en: string
+      due_date: date?
+      level_target: enum[Bronze, Silver, Gold, Platinum]
+      required_kinds: [string]
+  Submission:
+    key: submission_id
+    properties:
+      timestamp: datetime
+      status: enum[received, reviewing, accepted, needs_revision, incomplete]
+      complete: boolean
+      present_kinds: [string]
+      missing_kinds: [string]
+      files: [{name, type, size, path}]
+  Message:
+    key: msg_id
+    properties:
+      timestamp: datetime
+      type: enum[text, image, file, voice, link, system]
+      intent: enum[submission, question, answer, discussion, announcement, resource, social, system]
+      confidence: float
+      content: string
+      sender: string
+      is_from_teacher: boolean
+  QAPair:
+    key: qa_id
+    properties:
+      question: string
+      answer: string
+      topic_tags: [string]
+      quality_score: float      # 0..1
+      challenge_ref: string?
+      asked_at: datetime
+      answerer: string
+  Report:
+    key: report_id
+    properties:
+      type: enum[weekly, monthly]
+      generated_at: datetime
+      data_snapshot: json
+  Alert:
+    key: alert_id
+    properties:
+      type: enum[deadline_soon, overdue, silent_student, claimed_no_file, low_completion, activity_drop]
+      severity: enum[high, medium, low]
+      subject: string
+      message: string
+      evidence: json
+
+edges:
+  SENT:
+    from: Student
+    to: Message
+    properties: {timestamp: datetime, intent: string}
+  SUBMITTED:
+    from: Student
+    to: Submission
+    properties: {timestamp: datetime}
+  OF_CHALLENGE:
+    from: Submission
+    to: Challenge
+    properties: {complete: boolean}
+  TAGGED_WITH:
+    from: Message
+    to: Challenge
+    properties: {confidence: float}
+  ASKED:
+    from: Student
+    to: QAPair
+    properties: {timestamp: datetime}
+  ANSWERED:
+    from: Student
+    to: QAPair
+    properties: {timestamp: datetime}
+  MENTORED:
+    from: Student
+    to: Student
+    properties: {qa_id: string}
+    note: 从"谁回答了谁的问题"推断，不包含老师；只记录证据，不评价亲密度。
+  PROGRESSED_TO:
+    from: Student
+    to: Challenge
+    properties: {since: datetime}
+    note: 仅当该挑战的提交完整时写入，用于"进度"查询。
+
+constraints:
+  - every Submission has exactly one SUBMITTED in-edge and one OF_CHALLENGE out-edge
+  - MENTORED edges never originate from a teacher node (teachers are not Student nodes)
+  - node upserts are idempotent: replaying a message must not create a second node

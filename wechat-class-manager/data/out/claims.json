@@ -1,0 +1,450 @@
+[
+  {
+    "student_id": "S02",
+    "student_name": "同学B",
+    "challenge_id": "C1",
+    "msg_id": "m00024",
+    "timestamp": "2026-10-20T17:23:00+08:00",
+    "text": "C1 提交完毕，谢谢"
+  },
+  {
+    "student_id": "S06",
+    "student_name": "同学F",
+    "challenge_id": "C1",
+    "msg_id": "m00028",
+    "timestamp": "2026-10-20T19:16:00+08:00",
+    "text": "老师 C1 交了，麻烦查收"
+  },
+  {
+    "student_id": "S08",
+    "student_name": "同学H",
+    "challenge_id": "C1",
+    "msg_id": "m00038",
+    "timestamp": "2026-10-21T18:44:00+08:00",
+    "text": "老师 C1 交了，麻烦查收"
+  },
+  {
+    "student_id": "S18",
+    "student_name": "同学R",
+    "challenge_id": "C1",
+    "msg_id": "m00046",
+    "timestamp": "2026-10-21T22:15:00+08:00",
+    "text": "C1 的产出和日志都在上面"
+  },
+  {
+    "student_id": "S16",
+    "student_name": "同学P",
+    "challenge_id": "C5",
+    "msg_id": "m00048",
+    "timestamp": "2026-10-21T22:41:40+08:00",
+    "text": "我把 C5 发到助教邮箱了"
+  },
+  {
+    "student_id": "S07",
+    "student_name": "同学G",
+    "challenge_id": "C1",
+    "msg_id": "m00069",
+    "timestamp": "2026-10-22T16:51:00+08:00",
+    "text": "C1 提交完毕，谢谢"
+  },
+  {
+    "student_id": "S13",
+    "student_name": "同学M",
+    "challenge_id": "C2",
+    "msg_id": "m00090",
+    "timestamp": "2026-10-23T21:45:22+08:00",
+    "text": "我把 C2 发到助教邮箱了"
+  },
+  {
+    "student_id": "S03",
+    "student_name": "同学C",
+    "challenge_id": "C1",
+    "msg_id": "m00099",
+    "timestamp": "2026-10-24T14:27:00+08:00",
+    "text": "C1 提交完毕，谢谢"
+  },
+  {
+    "student_id": "S14",
+    "student_name": "同学N",
+    "challenge_id": "C1",
+    "msg_id": "m00105",
+    "timestamp": "2026-10-24T19:51:00+08:00",
+    "text": "C1 提交完毕，谢谢"
+  },
+  {
+    "student_id": "S12",
+    "student_name": "同学L",
+    "challenge_id": "C1",
+    "msg_id": "m00122",
+    "timestamp": "2026-10-25T23:15:00+08:00",
+    "text": "老师 C1 交了，麻烦查收"
+  },
+  {
+    "student_id": "S03",
+    "student_name": "同学C",
+    "challenge_id": "C2",
+    "msg_id": "m00139",
+    "timestamp": "2026-10-27T20:56:00+08:00",
+    "text": "C2 提交完毕，谢谢"
+  },
+  {
+    "student_id": "S08",
+    "student_name": "同学H",
+    "challenge_id": "C2",
+    "msg_id": "m00151",
+    "timestamp": "2026-10-28T18:01:00+08:00",
+    "text": "老师 C2 交了，麻烦查收"
+  },
+  {
+    "student_id": "S04",
+    "student_name": "同学D",
+    "challenge_id": "C2",
+    "msg_id": "m00159",
+    "timestamp": "2026-10-28T21:45:00+08:00",
+    "text": "C2 提交完毕，谢谢"
+  },
+  {
+    "student_id": "S07",
+    "student_name": "同学G",
+    "challenge_id": "C6",
+    "msg_id": "m00163",
+    "timestamp": "2026-10-28T22:57:26+08:00",
+    "text": "我把 C6 发到助教邮箱了"
+  },
+  {
+    "student_id": "S18",
+    "student_name": "同学R",
+    "challenge_id": "C2",
+    "msg_id": "m00200",
+    "timestamp": "2026-10-31T15:21:00+08:00",
+    "text": "C2 提交完毕，谢谢"
+  },
+  {
+    "student_id": "S12",
+    "student_name": "同学L",
+    "challenge_id": "C2",
+    "msg_id": "m00209",
+    "timestamp": "2026-10-31T20:13:00+08:00",
+    "text": "C2 提交完毕，谢谢"
+  },
+  {
+    "student_id": "S09",
+    "student_name": "同学I",
+    "challenge_id": "C2",
+    "msg_id": "m00220",
+    "timestamp": "2026-11-01T17:30:00+08:00",
+    "text": "C2 的产出和日志都在上面"
+  },
+  {
+    "student_id": "S05",
+    "student_name": "同学E",
+    "challenge_id": "C2",
+    "msg_id": "m00229",
+    "timestamp": "2026-11-01T20:27:00+08:00",
+    "text": "C2 提交完毕，谢谢"
+  },
+  {
+    "student_id": "S02",
+    "student_name": "同学B",
+    "challenge_id": "C2",
+    "msg_id": "m00232",
+    "timestamp": "2026-11-01T22:46:00+08:00",
+    "text": "老师 C2 交了，麻烦查收"
+  },
+  {
+    "student_id": "S17",
+    "student_name": "同学Q",
+    "challenge_id": "C3",
+    "msg_id": "m00252",
+    "timestamp": "2026-11-03T20:23:00+08:00",
+    "text": "老师 C3 交了，麻烦查收"
+  },
+  {
+    "student_id": "S13",
+    "student_name": "同学M",
+    "challenge_id": "C6",
+    "msg_id": "m00268",
+    "timestamp": "2026-11-04T22:12:00+08:00",
+    "text": "我把 C6 发到助教邮箱了"
+  },
+  {
+    "student_id": "S13",
+    "student_name": "同学M",
+    "challenge_id": "C3",
+    "msg_id": "m00279",
+    "timestamp": "2026-11-05T14:34:00+08:00",
+    "text": "C3 的产出和日志都在上面"
+  },
+  {
+    "student_id": "S07",
+    "student_name": "同学G",
+    "challenge_id": "C3",
+    "msg_id": "m00280",
+    "timestamp": "2026-11-05T14:40:00+08:00",
+    "text": "C3 的产出和日志都在上面"
+  },
+  {
+    "student_id": "S12",
+    "student_name": "同学L",
+    "challenge_id": "C3",
+    "msg_id": "m00287",
+    "timestamp": "2026-11-05T17:32:00+08:00",
+    "text": "C3 的产出和日志都在上面"
+  },
+  {
+    "student_id": "S01",
+    "student_name": "同学A",
+    "challenge_id": "C3",
+    "msg_id": "m00290",
+    "timestamp": "2026-11-05T18:59:00+08:00",
+    "text": "C3 提交完毕，谢谢"
+  },
+  {
+    "student_id": "S05",
+    "student_name": "同学E",
+    "challenge_id": "C3",
+    "msg_id": "m00295",
+    "timestamp": "2026-11-05T20:55:00+08:00",
+    "text": "C3 的产出和日志都在上面"
+  },
+  {
+    "student_id": "S09",
+    "student_name": "同学I",
+    "challenge_id": "C3",
+    "msg_id": "m00308",
+    "timestamp": "2026-11-06T20:23:00+08:00",
+    "text": "C3 提交完毕，谢谢"
+  },
+  {
+    "student_id": "S11",
+    "student_name": "同学K",
+    "challenge_id": "C1",
+    "msg_id": "m00309",
+    "timestamp": "2026-11-06T21:06:48+08:00",
+    "text": "我把 C1 发到助教邮箱了"
+  },
+  {
+    "student_id": "S01",
+    "student_name": "同学A",
+    "challenge_id": "C5",
+    "msg_id": "m00372",
+    "timestamp": "2026-11-11T22:02:45+08:00",
+    "text": "我把 C5 发到助教邮箱了"
+  },
+  {
+    "student_id": "S10",
+    "student_name": "同学J",
+    "challenge_id": "C4",
+    "msg_id": "m00378",
+    "timestamp": "2026-11-12T14:49:00+08:00",
+    "text": "C4 提交完毕，谢谢"
+  },
+  {
+    "student_id": "S13",
+    "student_name": "同学M",
+    "challenge_id": "C4",
+    "msg_id": "m00385",
+    "timestamp": "2026-11-12T20:07:00+08:00",
+    "text": "老师 C4 交了，麻烦查收"
+  },
+  {
+    "student_id": "S02",
+    "student_name": "同学B",
+    "challenge_id": "C4",
+    "msg_id": "m00412",
+    "timestamp": "2026-11-13T18:04:00+08:00",
+    "text": "老师 C4 交了，麻烦查收"
+  },
+  {
+    "student_id": "S16",
+    "student_name": "同学P",
+    "challenge_id": "C1",
+    "msg_id": "m00413",
+    "timestamp": "2026-11-13T21:44:53+08:00",
+    "text": "我把 C1 发到助教邮箱了"
+  },
+  {
+    "student_id": "S16",
+    "student_name": "同学P",
+    "challenge_id": "C4",
+    "msg_id": "m00425",
+    "timestamp": "2026-11-14T15:47:00+08:00",
+    "text": "C4 提交完毕，谢谢"
+  },
+  {
+    "student_id": "S04",
+    "student_name": "同学D",
+    "challenge_id": "C4",
+    "msg_id": "m00431",
+    "timestamp": "2026-11-15T17:41:00+08:00",
+    "text": "C4 提交完毕，谢谢"
+  },
+  {
+    "student_id": "S03",
+    "student_name": "同学C",
+    "challenge_id": "C4",
+    "msg_id": "m00438",
+    "timestamp": "2026-11-15T19:43:00+08:00",
+    "text": "老师 C4 交了，麻烦查收"
+  },
+  {
+    "student_id": "S13",
+    "student_name": "同学M",
+    "challenge_id": "C5",
+    "msg_id": "m00461",
+    "timestamp": "2026-11-17T19:31:00+08:00",
+    "text": "老师 C5 交了，麻烦查收"
+  },
+  {
+    "student_id": "S16",
+    "student_name": "同学P",
+    "challenge_id": "C5",
+    "msg_id": "m00480",
+    "timestamp": "2026-11-18T17:51:00+08:00",
+    "text": "C5 提交完毕，谢谢"
+  },
+  {
+    "student_id": "S11",
+    "student_name": "同学K",
+    "challenge_id": "C5",
+    "msg_id": "m00492",
+    "timestamp": "2026-11-18T22:47:00+08:00",
+    "text": "C5 的产出和日志都在上面"
+  },
+  {
+    "student_id": "S12",
+    "student_name": "同学L",
+    "challenge_id": "C5",
+    "msg_id": "m00502",
+    "timestamp": "2026-11-19T15:17:00+08:00",
+    "text": "C5 的产出和日志都在上面"
+  },
+  {
+    "student_id": "S05",
+    "student_name": "同学E",
+    "challenge_id": "C5",
+    "msg_id": "m00509",
+    "timestamp": "2026-11-19T17:15:00+08:00",
+    "text": "老师 C5 交了，麻烦查收"
+  },
+  {
+    "student_id": "S14",
+    "student_name": "同学N",
+    "challenge_id": "C2",
+    "msg_id": "m00532",
+    "timestamp": "2026-11-20T22:56:56+08:00",
+    "text": "我把 C2 发到助教邮箱了"
+  },
+  {
+    "student_id": "S03",
+    "student_name": "同学C",
+    "challenge_id": "C5",
+    "msg_id": "m00546",
+    "timestamp": "2026-11-21T19:51:00+08:00",
+    "text": "老师 C5 交了，麻烦查收"
+  },
+  {
+    "student_id": "S09",
+    "student_name": "同学I",
+    "challenge_id": "C5",
+    "msg_id": "m00551",
+    "timestamp": "2026-11-21T21:49:00+08:00",
+    "text": "C5 的产出和日志都在上面"
+  },
+  {
+    "student_id": "S04",
+    "student_name": "同学D",
+    "challenge_id": "C5",
+    "msg_id": "m00559",
+    "timestamp": "2026-11-22T17:31:00+08:00",
+    "text": "C5 的产出和日志都在上面"
+  },
+  {
+    "student_id": "S07",
+    "student_name": "同学G",
+    "challenge_id": "C6",
+    "msg_id": "m00576",
+    "timestamp": "2026-11-24T14:46:00+08:00",
+    "text": "C6 的产出和日志都在上面"
+  },
+  {
+    "student_id": "S10",
+    "student_name": "同学J",
+    "challenge_id": "C6",
+    "msg_id": "m00596",
+    "timestamp": "2026-11-25T17:36:00+08:00",
+    "text": "C6 提交完毕，谢谢"
+  },
+  {
+    "student_id": "S02",
+    "student_name": "同学B",
+    "challenge_id": "C6",
+    "msg_id": "m00600",
+    "timestamp": "2026-11-25T20:00:00+08:00",
+    "text": "老师 C6 交了，麻烦查收"
+  },
+  {
+    "student_id": "S01",
+    "student_name": "同学A",
+    "challenge_id": "C6",
+    "msg_id": "m00613",
+    "timestamp": "2026-11-26T14:40:00+08:00",
+    "text": "C6 的产出和日志都在上面"
+  },
+  {
+    "student_id": "S08",
+    "student_name": "同学H",
+    "challenge_id": "C2",
+    "msg_id": "m00638",
+    "timestamp": "2026-11-27T22:49:37+08:00",
+    "text": "我把 C2 发到助教邮箱了"
+  },
+  {
+    "student_id": "S04",
+    "student_name": "同学D",
+    "challenge_id": "C6",
+    "msg_id": "m00645",
+    "timestamp": "2026-11-28T15:07:00+08:00",
+    "text": "老师 C6 交了，麻烦查收"
+  },
+  {
+    "student_id": "S13",
+    "student_name": "同学M",
+    "challenge_id": "C6",
+    "msg_id": "m00651",
+    "timestamp": "2026-11-28T20:28:00+08:00",
+    "text": "老师 C6 交了，麻烦查收"
+  },
+  {
+    "student_id": "S12",
+    "student_name": "同学L",
+    "challenge_id": "C6",
+    "msg_id": "m00661",
+    "timestamp": "2026-11-29T22:59:00+08:00",
+    "text": "老师 C6 交了，麻烦查收"
+  },
+  {
+    "student_id": "S09",
+    "student_name": "同学I",
+    "challenge_id": "C6",
+    "msg_id": "m00663",
+    "timestamp": "2026-11-29T23:11:00+08:00",
+    "text": "C6 的产出和日志都在上面"
+  },
+  {
+    "student_id": "S03",
+    "student_name": "同学C",
+    "challenge_id": "C7",
+    "msg_id": "m00699",
+    "timestamp": "2026-12-01T23:10:00+08:00",
+    "text": "C7 提交完毕，谢谢"
+  },
+  {
+    "student_id": "S02",
+    "student_name": "同学B",
+    "challenge_id": "C7",
+    "msg_id": "m00702",
+    "timestamp": "2026-12-01T23:18:00+08:00",
+    "text": "C7 提交完毕，谢谢"
+  }
+]

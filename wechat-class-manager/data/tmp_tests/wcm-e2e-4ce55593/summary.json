@@ -1,0 +1,134 @@
+{
+  "group": "Elite20 AI+X 2026秋季班",
+  "now": "2026-12-01T23:27:00+08:00",
+  "window": {
+    "first": "2026-10-19T08:30:37+08:00",
+    "last": "2026-12-01T23:27:00+08:00"
+  },
+  "messages": 705,
+  "by_intent": {
+    "system": 3,
+    "social": 210,
+    "announcement": 9,
+    "discussion": 46,
+    "question": 34,
+    "answer": 71,
+    "submission": 319,
+    "resource": 13
+  },
+  "submissions": {
+    "total": 96,
+    "complete": 91,
+    "incomplete": 5,
+    "by_challenge": {
+      "C1": {
+        "submissions": 17,
+        "complete": 17,
+        "incomplete": 0,
+        "coverage": 0.85
+      },
+      "C2": {
+        "submissions": 15,
+        "complete": 14,
+        "incomplete": 1,
+        "coverage": 0.7
+      },
+      "C3": {
+        "submissions": 17,
+        "complete": 17,
+        "incomplete": 0,
+        "coverage": 0.85
+      },
+      "C4": {
+        "submissions": 14,
+        "complete": 13,
+        "incomplete": 1,
+        "coverage": 0.65
+      },
+      "C5": {
+        "submissions": 16,
+        "complete": 15,
+        "incomplete": 1,
+        "coverage": 0.75
+      },
+      "C6": {
+        "submissions": 13,
+        "complete": 11,
+        "incomplete": 2,
+        "coverage": 0.55
+      },
+      "C7": {
+        "submissions": 4,
+        "complete": 4,
+        "incomplete": 0,
+        "coverage": 0.2
+      },
+      "C8": {
+        "submissions": 0,
+        "complete": 0,
+        "incomplete": 0,
+        "coverage": 0.0
+      }
+    },
+    "students": 20
+  },
+  "qa": {
+    "count": 30,
+    "avg_quality": 0.802,
+    "answered_within_1h": 19,
+    "top_answerers": {
+      "王老师": 13,
+      "张雨桐": 4,
+      "周牧之": 2,
+      "陈嘉禾": 2,
+      "刘子涵": 2
+    },
+    "top_topics": {
+      "技能分享": 5,
+      "论文": 5,
+      "Web App": 5,
+      "翻译": 4,
+      "GitHub": 4,
+      "SKILL.md": 3,
+      "群内参与": 3,
+      "AAR": 3
+    }
+  },
+  "alerts": {
+    "overdue": 30,
+    "silent_student": 3,
+    "activity_drop": 3,
+    "claimed_no_file": 9,
+    "_total": 45
+  },
+  "graph": {
+    "nodes": {
+      "Challenge": 8,
+      "Message": 705,
+      "QAPair": 30,
+      "Student": 20,
+      "Submission": 96
+    },
+    "edges": {
+      "ANSWERED": 17,
+      "ASKED": 30,
+      "MENTORED": 17,
+      "OF_CHALLENGE": 96,
+      "PROGRESSED_TO": 91,
+      "SENT": 643,
+      "SUBMITTED": 96,
+      "TAGGED_WITH": 473
+    },
+    "total_nodes": 859,
+    "total_edges": 1463
+  },
+  "timings_ms": {
+    "load": 25.18,
+    "classify": 39.57,
+    "link": 12.03,
+    "detect": 6.4,
+    "qa": 26.57,
+    "graph": 541.46,
+    "alerts": 9.81
+  }
+}

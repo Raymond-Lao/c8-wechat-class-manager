@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/elite20/wechat-class-manager/schemas/submission.schema.json",
+  "title": "Detected challenge submission",
+  "description": "One (student, challenge) submission batch after grouping by the 48h window.",
+  "type": "object",
+  "required": ["submission_id", "student_id", "student_name", "challenge_id", "timestamp", "status", "files"],
+  "additionalProperties": false,
+  "properties": {
+    "submission_id": {"type": "string", "pattern": "^sub_"},
+    "student_id": {"type": "string", "pattern": "^S\\d{2}$"},
+    "student_name": {"type": "string"},
+    "challenge_id": {"type": "string", "pattern": "^C[1-8]$"},
+    "timestamp": {"type": "string", "format": "date-time"},
+    "files": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "type"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string"},
+          "type": {"enum": ["file", "image", "link"]},
+          "size": {"type": "integer", "minimum": 0},
+          "path": {"type": "string"}
+        }
+      }
+    },
+    "level_claimed": {"enum": ["Bronze", "Silver", "Gold", "Platinum"]},
+    "status": {"enum": ["received", "reviewing", "accepted", "needs_revision", "incomplete"]},
+    "source_msg_id": {"type": "string"},
+    "required_kinds": {"type": "array", "items": {"type": "string"}},
+    "present_kinds": {"type": "array", "items": {"type": "string"}},
+    "missing_kinds": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "required_kinds − present_kinds. Non-empty means the teacher should follow up."
+    },
+    "complete": {"type": "boolean", "description": "Derived: missing_kinds is empty." }
+  }
+}

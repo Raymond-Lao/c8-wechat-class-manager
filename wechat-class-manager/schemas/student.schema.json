@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/elite20/wechat-class-manager/schemas/student.schema.json",
+  "title": "Student roster entry",
+  "description": "data/students.json — the identity bridge between WeChat nicknames and the class roster.",
+  "type": "object",
+  "required": ["student_id", "wechat_id", "nickname"],
+  "additionalProperties": false,
+  "properties": {
+    "student_id": {"type": "string", "pattern": "^S\\d{2}$", "description": "Stable internal id, never shown to students."},
+    "wechat_id": {"type": "string", "minLength": 1, "description": "wxid from the export."},
+    "nickname": {"type": "string", "minLength": 1, "description": "群昵称；改名会导致匹配失败，需同步更新。"},
+    "name_en": {"type": "string"},
+    "major": {"type": "string"},
+    "enrollment_date": {"type": "string", "format": "date"},
+    "skill_tags": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Self-declared or inferred tags; inferred ones must be marked elsewhere, never silently asserted."
+    },
+    "role": {"enum": ["student", "teacher", "assistant"]},
+    "cohort": {"type": "string"}
+  }
+}

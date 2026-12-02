@@ -1,0 +1,13 @@
+{
+  "nodes": [
+    {
+      "id": "student:a",
+      "type": "Student",
+      "key": "a",
+      "props": {
+        "nickname": "张三"
+      }
+    }
+  ],
+  "edges": []
+}

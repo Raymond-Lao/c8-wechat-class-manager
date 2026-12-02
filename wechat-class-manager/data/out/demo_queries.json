@@ -1,0 +1,794 @@
+[
+  {
+    "intent": "missing",
+    "intent_label": "谁没交 / 缺交清单",
+    "question": "C4 还有谁没交？",
+    "answer": "**C4（技能分享）** 未完成提交 7 条：\n\n| 学生 | 状态 | 说明 |\n|---|---|---|\n| 刘子涵 | 文件不齐 | 缺 AI日志、拿来说明 |\n| 孙嘉怡 | 未提交 | — |\n| 何书宁 | 未提交 | — |\n| 高远航 | 未提交 | — |\n| 谢知微 | 未提交 | — |\n| 邓亦舟 | 未提交 | — |\n| 蒋南星 | 未提交 | — |",
+    "data": {
+      "challenge": "C4",
+      "rows": [
+        {
+          "challenge": "C4",
+          "student": "刘子涵",
+          "state": "文件不齐",
+          "detail": "缺 AI日志、拿来说明"
+        },
+        {
+          "challenge": "C4",
+          "student": "孙嘉怡",
+          "state": "未提交",
+          "detail": "—"
+        },
+        {
+          "challenge": "C4",
+          "student": "何书宁",
+          "state": "未提交",
+          "detail": "—"
+        },
+        {
+          "challenge": "C4",
+          "student": "高远航",
+          "state": "未提交",
+          "detail": "—"
+        },
+        {
+          "challenge": "C4",
+          "student": "谢知微",
+          "state": "未提交",
+          "detail": "—"
+        },
+        {
+          "challenge": "C4",
+          "student": "邓亦舟",
+          "state": "未提交",
+          "detail": "—"
+        },
+        {
+          "challenge": "C4",
+          "student": "蒋南星",
+          "state": "未提交",
+          "detail": "—"
+        }
+      ]
+    },
+    "evidence": [
+      "graph: Student -[SUBMITTED]-> Submission -[OF_CHALLENGE]-> Challenge",
+      "completeness = required_kinds − present_kinds"
+    ]
+  },
+  {
+    "intent": "student_submissions",
+    "intent_label": "某个学生提交了哪些挑战",
+    "question": "张雨桐提交了哪些挑战？",
+    "answer": "**张雨桐** 共 7 次提交：\n\n| 挑战 | 时间 | 状态 | 文件 |\n|---|---|---|---|\n| C1 | 10-20 17:06 | 完整 | 张雨桐_C1_拿来说明.md、张雨桐_C1_产出.md、张雨桐_C1_… |\n| C2 | 11-01 22:30 | 缺 AI日志、拿来说明 | 张雨桐_C2_产出.md |\n| C3 | 11-03 23:01 | 完整 | 张雨桐_C3_产出.md、张雨桐_C3_AI日志.md |\n| C4 | 11-13 17:28 | 完整 | 张雨桐_C4_拿来说明.md、张雨桐_C4_产出.md、张雨桐_C4_… |\n| C5 | 11-17 23:36 | 完整 | 张雨桐_C5_AI日志.md、张雨桐_C5_拿来说明.md、张雨桐_C… |\n| C6 | 11-25 19:38 | 完整 | 张雨桐_C6_AI日志.md、张雨桐_C6_产出.md、张雨桐_C6_… |\n| C7 | 12-01 22:14 | 完整 | 张雨桐_C7_产出.md、张雨桐_C7_AI日志.md、张雨桐_C7_… |",
+    "data": {
+      "student": "张雨桐",
+      "submissions": [
+        {
+          "submission_id": "sub_S02_C1_202610201706",
+          "student_id": "S02",
+          "student_name": "张雨桐",
+          "challenge_id": "C1",
+          "timestamp": "2026-10-20T17:06:00+08:00",
+          "files": [
+            {
+              "name": "张雨桐_C1_拿来说明.md",
+              "type": "file",
+              "size": 84,
+              "path": "群文件/张雨桐/张雨桐_C1_拿来说明.md"
+            },
+            {
+              "name": "张雨桐_C1_产出.md",
+              "type": "file",
+              "size": 60,
+              "path": "群文件/张雨桐/张雨桐_C1_产出.md"
+            },
+            {
+              "name": "张雨桐_C1_AI日志.md",
+              "type": "file",
+              "size": 84,
+              "path": "群文件/张雨桐/张雨桐_C1_AI日志.md"
+            }
+          ],
+          "level_claimed": "Bronze",
+          "status": "received",
+          "source_msg_id": "m00021",
+          "required_kinds": [
+            "产出",
+            "AI日志",
+            "拿来说明"
+          ],
+          "present_kinds": [
+            "AI日志",
+            "产出",
+            "拿来说明"
+          ],
+          "missing_kinds": [],
+          "complete": true
+        },
+        {
+          "submission_id": "sub_S02_C2_202611012230",
+          "student_id": "S02",
+          "student_name": "张雨桐",
+          "challenge_id": "C2",
+          "timestamp": "2026-11-01T22:30:00+08:00",
+          "files": [
+            {
+              "name": "张雨桐_C2_产出.md",
+              "type": "file",
+              "size": 60,
+              "path": "群文件/张雨桐/张雨桐_C2_产出.md"
+            }
+          ],
+          "level_claimed": "Bronze",
+          "status": "incomplete",
+          "source_msg_id": "m00231",
+          "required_kinds": [
+            "产出",
+            "AI日志",
+            "拿来说明"
+          ],
+          "present_kinds": [
+            "产出"
+          ],
+          "missing_kinds": [
+            "AI日志",
+            "拿来说明"
+          ],
+          "complete": false
+        },
+        {
+          "submission_id": "sub_S02_C3_202611032301",
+          "student_id": "S02",
+          "student_name": "张雨桐",
+          "challenge_id": "C3",
+          "timestamp": "2026-11-03T23:01:00+08:00",
+          "files": [
+            {
+              "name": "张雨桐_C3_产出.md",
+              "type": "file",
+              "size": 60,
+              "path": "群文件/张雨桐/张雨桐_C3_产出.md"
+            },
+            {
+              "name": "张雨桐_C3_AI日志.md",
+              "type": "file",
+              "size": 84,
+              "path": "群文件/张雨桐/张雨桐_C3_AI日志.md"
+            }
+          ],
+          "level_claimed": "Bronze",
+          "status": "received",
+          "source_msg_id": "m00257",
+          "required_kinds": [
+            "产出",
+            "AI日志"
+          ],
+          "present_kinds": [
+            "AI日志",
+            "产出"
+          ],
+          "missing_kinds": [],
+          "complete": true
+        },
+        {
+          "submission_id": "sub_S02_C4_202611131728",
+          "student_id": "S02",
+          "student_name": "张雨桐",
+          "challenge_id": "C4",
+          "timestamp": "2026-11-13T17:28:00+08:00",
+          "files": [
+            {
+              "name": "张雨桐_C4_拿来说明.md",
+              "type": "file",
+              "size": 84,
+              "path": "群文件/张雨桐/张雨桐_C4_拿来说明.md"
+            },
+            {
+              "name": "张雨桐_C4_产出.md",
+              "type": "file",
+              "size": 60,
+              "path": "群文件/张雨桐/张雨桐_C4_产出.md"
+            },
+            {
+              "name": "张雨桐_C4_AI日志.md",
+              "type": "file",
+              "size": 84,
+              "path": "群文件/张雨桐/张雨桐_C4_AI日志.md"
+            }
+          ],
+          "level_claimed": "Silver",
+          "status": "received",
+          "source_msg_id": "m00409",
+          "required_kinds": [
+            "产出",
+            "AI日志",
+            "拿来说明"
+          ],
+          "present_kinds": [
+            "AI日志",
+            "产出",
+            "拿来说明"
+          ],
+          "missing_kinds": [],
+          "complete": true
+        },
+        {
+          "submission_id": "sub_S02_C5_202611172336",
+          "student_id": "S02",
+          "student_name": "张雨桐",
+          "challenge_id": "C5",
+          "timestamp": "2026-11-17T23:36:00+08:00",
+          "files": [
+            {
+              "name": "张雨桐_C5_AI日志.md",
+              "type": "file",
+              "size": 84,
+              "path": "群文件/张雨桐/张雨桐_C5_AI日志.md"
+            },
+            {
+              "name": "张雨桐_C5_拿来说明.md",
+              "type": "file",
+              "size": 84,
+              "path": "群文件/张雨桐/张雨桐_C5_拿来说明.md"
+            },
+            {
+              "name": "张雨桐_C5_产出.md",
+              "type": "file",
+              "size": 60,
+              "path": "群文件/张雨桐/张雨桐_C5_产出.md"
+            }
+          ],
+          "level_claimed": "Silver",
+          "status": "received",
+          "source_msg_id": "m00467",
+          "required_kinds": [
+            "产出",
+            "AI日志",
+            "拿来说明"
+          ],
+          "present_kinds": [
+            "AI日志",
+            "产出",
+            "拿来说明"
+          ],
+          "missing_kinds": [],
+          "complete": true
+        },
+        {
+          "submission_id": "sub_S02_C6_202611251938",
+          "student_id": "S02",
+          "student_name": "张雨桐",
+          "challenge_id": "C6",
+          "timestamp": "2026-11-25T19:38:00+08:00",
+          "files": [
+            {
+              "name": "张雨桐_C6_AI日志.md",
+              "type": "file",
+              "size": 84,
+              "path": "群文件/张雨桐/张雨桐_C6_AI日志.md"
+            },
+            {
+              "name": "张雨桐_C6_产出.md",
+              "type": "file",
+              "size": 60,
+              "path": "群文件/张雨桐/张雨桐_C6_产出.md"
+            },
+            {
+              "name": "张雨桐_C6_拿来说明.md",
+              "type": "file",
+              "size": 84,
+              "path": "群文件/张雨桐/张雨桐_C6_拿来说明.md"
+            }
+          ],
+          "level_claimed": "Gold",
+          "status": "received",
+          "source_msg_id": "m00597",
+          "required_kinds": [
+            "产出",
+            "AI日志",
+            "拿来说明"
+          ],
+          "present_kinds": [
+            "AI日志",
+            "产出",
+            "拿来说明"
+          ],
+          "missing_kinds": [],
+          "complete": true
+        },
+        {
+          "submission_id": "sub_S02_C7_202612012214",
+          "student_id": "S02",
+          "student_name": "张雨桐",
+          "challenge_id": "C7",
+          "timestamp": "2026-12-01T22:14:00+08:00",
+          "files": [
+            {
+              "name": "张雨桐_C7_产出.md",
+              "type": "file",
+              "size": 60,
+              "path": "群文件/张雨桐/张雨桐_C7_产出.md"
+            },
+            {
+              "name": "张雨桐_C7_AI日志.md",
+              "type": "file",
+              "size": 84,
+              "path": "群文件/张雨桐/张雨桐_C7_AI日志.md"
+            },
+            {
+              "name": "张雨桐_C7_拿来说明.md",
+              "type": "file",
+              "size": 84,
+              "path": "群文件/张雨桐/张雨桐_C7_拿来说明.md"
+            }
+          ],
+          "level_claimed": "Gold",
+          "status": "received",
+          "source_msg_id": "m00687",
+          "required_kinds": [
+            "产出",
+            "AI日志",
+            "拿来说明"
+          ],
+          "present_kinds": [
+            "AI日志",
+            "产出",
+            "拿来说明"
+          ],
+          "missing_kinds": [],
+          "complete": true
+        }
+      ]
+    },
+    "evidence": [
+      "graph: student:wx_u002 -[SUBMITTED]-> *"
+    ]
+  },
+  {
+    "intent": "active",
+    "intent_label": "活跃度排行",
+    "question": "最近一周谁最活跃？",
+    "answer": "最近 7 天活跃度 Top 5（有效发言 + 2×答疑数）：\n\n| # | 学生 | 发言 | 有效发言 | 答疑 | 得分 |\n|---|---|---|---|---|---|\n| 1 | 刘子涵 | 8 | 8 | 1 | 10 |\n| 2 | 王浩然 | 10 | 8 | 0 | 8 |\n| 3 | 张雨桐 | 9 | 8 | 0 | 8 |\n| 4 | 周牧之 | 8 | 7 | 0 | 7 |\n| 5 | 李瑞翔 | 9 | 6 | 0 | 6 |",
+    "data": {
+      "days": 7,
+      "ranking": [
+        {
+          "student_id": "S05",
+          "student_name": "刘子涵",
+          "messages": 8,
+          "substantive": 8,
+          "answers_given": 1,
+          "score": 10
+        },
+        {
+          "student_id": "S03",
+          "student_name": "王浩然",
+          "messages": 10,
+          "substantive": 8,
+          "answers_given": 0,
+          "score": 8
+        },
+        {
+          "student_id": "S02",
+          "student_name": "张雨桐",
+          "messages": 9,
+          "substantive": 8,
+          "answers_given": 0,
+          "score": 8
+        },
+        {
+          "student_id": "S08",
+          "student_name": "周牧之",
+          "messages": 8,
+          "substantive": 7,
+          "answers_given": 0,
+          "score": 7
+        },
+        {
+          "student_id": "S01",
+          "student_name": "李瑞翔",
+          "messages": 9,
+          "substantive": 6,
+          "answers_given": 0,
+          "score": 6
+        }
+      ]
+    },
+    "evidence": [
+      "graph: Student -[SENT]-> Message",
+      "window = now-7d"
+    ]
+  },
+  {
+    "intent": "faq",
+    "intent_label": "常见问题（Q&A 沉淀）",
+    "question": "关于 GitHub 的常见问题有哪些？",
+    "answer": "找到 4 条相关问答（主题：GitHub）：\n\n**Q1. GitHub 的 issue 模板要自己做吗？**\nA（陈嘉禾）：不用，但建议开 2–3 个 issue 记录已知问题和后续计划，能体现协作过程。\n  质量分 0.85 ｜ 标签 GitHub/模板\n\n**Q2. 请问 GitHub 那边 README 里要不要写 license？**\nA（张雨桐）：建议写，MIT 最省事；没有 license 别人默认不能复用你的代码。\n  质量分 0.81 ｜ 标签 GitHub/README\n\n**Q3. C5 的仓库必须 public 吗？private 能不能提交？**\nA（唐予安）：private 也行，但必须把老师加成 collaborator，否则验证人打不开就等于没交。\n  质量分 0.87 ｜ 标签 GitHub/仓库/提交\n\n**Q4. C5 的 commit 记录老师能看到吗，还是只看仓库链接？**\nA（王老师）：看 commit 记录，主要看是不是渐进提交，一次性灌进去的会被问。\n  质量分 0.82 ｜ 标签 GitHub/仓库/提交",
+    "data": {
+      "topic": "GitHub",
+      "pairs": [
+        {
+          "qa_id": "qa_0018",
+          "question_msg_id": "m00456",
+          "question": "GitHub 的 issue 模板要自己做吗？",
+          "asker_id": "wx_u006",
+          "asker_name": "赵晨曦",
+          "asked_at": "2026-11-17T11:35:23+08:00",
+          "answer_msg_id": "m00457",
+          "answer": "不用，但建议开 2–3 个 issue 记录已知问题和后续计划，能体现协作过程。",
+          "answerer_id": "wx_u012",
+          "answerer_name": "陈嘉禾",
+          "answered_at": "2026-11-17T12:09:23+08:00",
+          "topic_tags": [
+            "GitHub",
+            "模板"
+          ],
+          "quality_score": 0.855,
+          "challenge_ref": "C5",
+          "latency_minutes": 34
+        },
+        {
+          "qa_id": "qa_0020",
+          "question_msg_id": "m00494",
+          "question": "请问 GitHub 那边 README 里要不要写 license？",
+          "asker_id": "wx_u003",
+          "asker_name": "王浩然",
+          "asked_at": "2026-11-19T11:30:45+08:00",
+          "answer_msg_id": "m00495",
+          "answer": "建议写，MIT 最省事；没有 license 别人默认不能复用你的代码。",
+          "answerer_id": "wx_u002",
+          "answerer_name": "张雨桐",
+          "answered_at": "2026-11-19T12:30:45+08:00",
+          "topic_tags": [
+            "GitHub",
+            "README"
+          ],
+          "quality_score": 0.805,
+          "challenge_ref": "C5",
+          "latency_minutes": 60
+        },
+        {
+          "qa_id": "qa_0019",
+          "question_msg_id": "m00474",
+          "question": "C5 的仓库必须 public 吗？private 能不能提交？",
+          "asker_id": "wx_u012",
+          "asker_name": "陈嘉禾",
+          "asked_at": "2026-11-18T14:31:07+08:00",
+          "answer_msg_id": "m00476",
+          "answer": "private 也行，但必须把老师加成 collaborator，否则验证人打不开就等于没交。",
+          "answerer_id": "wx_u018",
+          "answerer_name": "唐予安",
+          "answered_at": "2026-11-18T15:47:07+08:00",
+          "topic_tags": [
+            "GitHub",
+            "仓库",
+            "提交"
+          ],
+          "quality_score": 0.873,
+          "challenge_ref": "C5",
+          "latency_minutes": 76
+        },
+        {
+          "qa_id": "qa_0017",
+          "question_msg_id": "m00444",
+          "question": "C5 的 commit 记录老师能看到吗，还是只看仓库链接？",
+          "asker_id": "wx_u006",
+          "asker_name": "赵晨曦",
+          "asked_at": "2026-11-16T10:13:21+08:00",
+          "answer_msg_id": "m00445",
+          "answer": "看 commit 记录，主要看是不是渐进提交，一次性灌进去的会被问。",
+          "answerer_id": "wx_teacher_01",
+          "answerer_name": "王老师",
+          "answered_at": "2026-11-16T10:41:21+08:00",
+          "topic_tags": [
+            "GitHub",
+            "仓库",
+            "提交"
+          ],
+          "quality_score": 0.819,
+          "challenge_ref": "C5",
+          "latency_minutes": 28
+        }
+      ]
+    },
+    "evidence": [
+      "graph: (Student)-[ASKED]->(QAPair)<-[ANSWERED]-(Student)"
+    ]
+  },
+  {
+    "intent": "completion",
+    "intent_label": "各挑战完成率",
+    "question": "各挑战完成率是多少？",
+    "answer": "各挑战完成率：\n\n| 挑战 | 名称 | 截止 | 完整提交 | 文件不齐 | 未提交 | 覆盖率 |\n|---|---|---|---|---|---|---|\n| C1 | 翻译 | 2026-10-25 | 17 | 0 | 3 | 85% |\n| C2 | 论文 | 2026-11-01 | 14 | 1 | 5 | 70% |\n| C3 | 群内参与 | 2026-11-08 | 17 | 0 | 3 | 85% |\n| C4 | 技能分享 | 2026-11-15 | 13 | 1 | 6 | 65% |\n| C5 | GitHub | 2026-11-22 | 15 | 1 | 4 | 75% |\n| C6 | Web App | 2026-11-29 | 11 | 2 | 7 | 55% |\n| C7 | 内容传播 | 2026-12-04 | 4 | 0 | 16 | 20% ⏳ |\n| C8 | 真实项目落地 | 2026-12-31 | 0 | 0 | 20 | 0% ⏳ |\n\n已开始挑战平均覆盖率 **72%**；全学期累计 91/160 = **57%**（按 20 人 × 8 挑战计）",
+    "data": {
+      "rows": [
+        {
+          "challenge_id": "C1",
+          "name": "翻译",
+          "due_date": "2026-10-25",
+          "started": true,
+          "submitted": 17,
+          "complete": 17,
+          "incomplete": 0,
+          "missing": 3,
+          "coverage": 0.85
+        },
+        {
+          "challenge_id": "C2",
+          "name": "论文",
+          "due_date": "2026-11-01",
+          "started": true,
+          "submitted": 15,
+          "complete": 14,
+          "incomplete": 1,
+          "missing": 5,
+          "coverage": 0.7
+        },
+        {
+          "challenge_id": "C3",
+          "name": "群内参与",
+          "due_date": "2026-11-08",
+          "started": true,
+          "submitted": 17,
+          "complete": 17,
+          "incomplete": 0,
+          "missing": 3,
+          "coverage": 0.85
+        },
+        {
+          "challenge_id": "C4",
+          "name": "技能分享",
+          "due_date": "2026-11-15",
+          "started": true,
+          "submitted": 14,
+          "complete": 13,
+          "incomplete": 1,
+          "missing": 6,
+          "coverage": 0.65
+        },
+        {
+          "challenge_id": "C5",
+          "name": "GitHub",
+          "due_date": "2026-11-22",
+          "started": true,
+          "submitted": 16,
+          "complete": 15,
+          "incomplete": 1,
+          "missing": 4,
+          "coverage": 0.75
+        },
+        {
+          "challenge_id": "C6",
+          "name": "Web App",
+          "due_date": "2026-11-29",
+          "started": true,
+          "submitted": 13,
+          "complete": 11,
+          "incomplete": 2,
+          "missing": 7,
+          "coverage": 0.55
+        },
+        {
+          "challenge_id": "C7",
+          "name": "内容传播",
+          "due_date": "2026-12-04",
+          "started": false,
+          "submitted": 4,
+          "complete": 4,
+          "incomplete": 0,
+          "missing": 16,
+          "coverage": 0.2
+        },
+        {
+          "challenge_id": "C8",
+          "name": "真实项目落地",
+          "due_date": "2026-12-31",
+          "started": false,
+          "submitted": 0,
+          "complete": 0,
+          "incomplete": 0,
+          "missing": 20,
+          "coverage": 0.0
+        }
+      ]
+    },
+    "evidence": [
+      "graph: OF_CHALLENGE + completeness flag"
+    ]
+  },
+  {
+    "intent": "profile",
+    "intent_label": "学生画像",
+    "question": "李瑞翔的画像",
+    "answer": "**李瑞翔**（计算机科学与技术）画像\n\n- 提交：6 个挑战完整提交（已开始 6 个，共 8 个；提交记录 6 次）\n- 发言：累计 46 条，近 30 天 33 条\n- 提问/答疑：提问 3 次，回答他人 0 次\n- 最近发言：2026-12-01T22:04:00+08:00（0 天前）\n- 发言结构：提交 20、闲聊 18、讨论 4、提问 3\n- 受过帮助：2 位同学",
+    "data": {
+      "student": "李瑞翔",
+      "submissions": 6,
+      "complete": 6,
+      "messages": 46,
+      "asked": 3,
+      "answered": 0,
+      "by_intent": {
+        "social": 18,
+        "submission": 20,
+        "discussion": 4,
+        "question": 3,
+        "answer": 1
+      },
+      "silent_days": 0
+    },
+    "evidence": [
+      "graph: student:wx_u001 neighbors"
+    ]
+  },
+  {
+    "intent": "risk",
+    "intent_label": "风险预警",
+    "question": "现在谁需要重点关注？",
+    "answer": "需要关注的学生 14 人（high 6 / medium 8）：\n\n| 学生 | 等级 | 原因 |\n|---|---|---|\n| 高远航 | high | 逾期未交 C1、C2、C3、C4、C5、C6；已 35 天未发言 |\n| 谢知微 | high | 逾期未交 C1、C2、C4、C5、C6；已 22 天未发言 |\n| 蒋南星 | high | 逾期未交 C1、C2、C3、C4、C5、C6；从未在群里发言 |\n| 孙嘉怡 | high | 逾期未交 C2、C4 |\n| 何书宁 | high | 逾期未交 C4、C6 |\n| 邓亦舟 | high | 逾期未交 C2、C4、C5、C6 |\n| 张雨桐 | medium | 文件不齐 C2 |\n| 刘子涵 | medium | 文件不齐 C4 |\n| 赵晨曦 | medium | 逾期未交 C3 |\n| 吴梓萱 | medium | 文件不齐 C5 |\n| 冯乐言 | medium | 文件不齐 C6 |\n| 林暮雪 | medium | 文件不齐 C6 |\n| … | | 共 14 人 |",
+    "data": {
+      "rows": [
+        {
+          "student": "高远航",
+          "student_id": "S15",
+          "reasons": [
+            "逾期未交 C1、C2、C3、C4、C5、C6",
+            "已 35 天未发言"
+          ],
+          "severity": "high",
+          "silent_days": 35
+        },
+        {
+          "student": "谢知微",
+          "student_id": "S17",
+          "reasons": [
+            "逾期未交 C1、C2、C4、C5、C6",
+            "已 22 天未发言"
+          ],
+          "severity": "high",
+          "silent_days": 22
+        },
+        {
+          "student": "蒋南星",
+          "student_id": "S20",
+          "reasons": [
+            "逾期未交 C1、C2、C3、C4、C5、C6",
+            "从未在群里发言"
+          ],
+          "severity": "high",
+          "silent_days": null
+        },
+        {
+          "student": "孙嘉怡",
+          "student_id": "S07",
+          "reasons": [
+            "逾期未交 C2、C4"
+          ],
+          "severity": "high",
+          "silent_days": 1
+        },
+        {
+          "student": "何书宁",
+          "student_id": "S14",
+          "reasons": [
+            "逾期未交 C4、C6"
+          ],
+          "severity": "high",
+          "silent_days": 0
+        },
+        {
+          "student": "邓亦舟",
+          "student_id": "S19",
+          "reasons": [
+            "逾期未交 C2、C4、C5、C6"
+          ],
+          "severity": "high",
+          "silent_days": 5
+        },
+        {
+          "student": "张雨桐",
+          "student_id": "S02",
+          "reasons": [
+            "文件不齐 C2"
+          ],
+          "severity": "medium",
+          "silent_days": 0
+        },
+        {
+          "student": "刘子涵",
+          "student_id": "S05",
+          "reasons": [
+            "文件不齐 C4"
+          ],
+          "severity": "medium",
+          "silent_days": 0
+        },
+        {
+          "student": "赵晨曦",
+          "student_id": "S06",
+          "reasons": [
+            "逾期未交 C3"
+          ],
+          "severity": "medium",
+          "silent_days": 0
+        },
+        {
+          "student": "吴梓萱",
+          "student_id": "S09",
+          "reasons": [
+            "文件不齐 C5"
+          ],
+          "severity": "medium",
+          "silent_days": 2
+        },
+        {
+          "student": "冯乐言",
+          "student_id": "S11",
+          "reasons": [
+            "文件不齐 C6"
+          ],
+          "severity": "medium",
+          "silent_days": 0
+        },
+        {
+          "student": "林暮雪",
+          "student_id": "S13",
+          "reasons": [
+            "文件不齐 C6"
+          ],
+          "severity": "medium",
+          "silent_days": 0
+        },
+        {
+          "student": "罗清和",
+          "student_id": "S16",
+          "reasons": [
+            "逾期未交 C6"
+          ],
+          "severity": "medium",
+          "silent_days": 3
+        },
+        {
+          "student": "唐予安",
+          "student_id": "S18",
+          "reasons": [
+            "逾期未交 C6"
+          ],
+          "severity": "medium",
+          "silent_days": 0
+        }
+      ]
+    },
+    "evidence": [
+      "rules: overdue missing/incomplete + silence window"
+    ]
+  },
+  {
+    "intent": "status",
+    "intent_label": "班级整体状态",
+    "question": "这周班级状态如何？",
+    "answer": "**最近 7 天班级状态**（截至 12-01 23:27）\n\n- 消息 116 条，活跃 20/20 人\n- 新增提交 15 次（完整 13）\n- 新增问答 7 对\n- 已开始挑战平均覆盖率 72%\n- 消息结构：提交 52、闲聊 34、回答 14\n👉 14 位同学触发风险规则，可用「谁需要关注」查看明细。",
+    "data": {
+      "days": 7,
+      "messages": 116,
+      "active_students": 20,
+      "submissions": 15,
+      "qa": 7,
+      "avg_coverage": 0.725,
+      "by_intent": {
+        "social": 34,
+        "submission": 52,
+        "question": 8,
+        "answer": 14,
+        "discussion": 3,
+        "resource": 2,
+        "system": 1,
+        "announcement": 2
+      }
+    },
+    "evidence": [
+      "graph: aggregate over Message/Submission/QAPair"
+    ]
+  }
+]

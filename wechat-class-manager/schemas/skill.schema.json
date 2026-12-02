@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/elite20/wechat-class-manager/schemas/skill.schema.json",
+  "title": "Agent Skill manifest",
+  "description": "Machine-readable companion to SKILL.md. SKILL.md tells a human (and an LLM reading docs) what the skill does; skill.json lets an agent runtime register it without parsing prose.",
+  "type": "object",
+  "required": [
+    "name",
+    "version",
+    "description",
+    "module",
+    "entrypoints",
+    "triggers",
+    "capabilities",
+    "boundaries",
+    "requires"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "name": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{2,40}$",
+      "description": "Must equal the directory name under skills/."
+    },
+    "version": {"type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$"},
+    "description": {"type": "string", "minLength": 20, "maxLength": 300},
+    "module": {
+      "type": "string",
+      "description": "Dotted import path that must be importable, e.g. wcm.bridge."
+    },
+    "entrypoints": {
+      "type": "object",
+      "required": ["cli"],
+      "additionalProperties": false,
+      "properties": {
+        "cli": {
+          "type": "array",
+          "items": {"type": "string"},
+          "minItems": 1,
+          "description": "Subcommand path, e.g. [\"ask\"] -> python -m wcm.cli ask ..."
+        },
+        "python": {"type": "string", "description": "Dotted callable, e.g. wcm.query.QueryEngine.ask"}
+      }
+    },
+    "contracts": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "input": {"type": ["string", "null"]},
+        "output": {"type": ["string", "null"]},
+        "requires_human_review": {"type": "boolean"}
+      }
+    },
+    "triggers": {
+      "type": "array",
+      "minItems": 3,
+      "items": {"type": "string"},
+      "description": "Natural-language utterances that should route to this skill."
+    },
+    "capabilities": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "boundaries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"type": "string"},
+      "description": "What this skill must NOT be used for. Agents need this as much as capabilities."
+    },
+    "requires": {
+      "type": "object",
+      "required": ["python"],
+      "additionalProperties": false,
+      "properties": {
+        "python": {"type": "string", "description": "PEP 440 specifier, e.g. >=3.10"},
+        "packages": {"type": "array", "items": {"type": "string"}},
+        "env": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "side_effects": {
+      "type": "array",
+      "items": {"type": "string"},
+      "description": "Files written or tables mutated. Lets a runtime show a dry-run warning."
+    }
+  }
+}

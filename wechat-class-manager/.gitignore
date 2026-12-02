@@ -1,0 +1,28 @@
+# runtime / generated artifacts
+data/graph.db
+data/test_graph*.db
+data/out/
+data/state/
+data/tmp/
+data/tmp_tests/
+data/tmp*.db
+__pycache__/
+*.pyc
+*.pyo
+
+# annotation table + redaction map: local only
+data/annotation/
+data/redacted/map.json
+data/redacted/*.db
+
+# local exports that must never be committed (personal data)
+data/messages_real*.jsonl
+data/*_real*.json
+*.db-wal
+*.db-shm
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

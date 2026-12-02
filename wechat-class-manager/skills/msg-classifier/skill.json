@@ -1,0 +1,33 @@
+{
+  "name": "msg-classifier",
+  "version": "0.3.0",
+  "description": "给每条群消息打意图标签（8 类）与挑战归属（C1–C8），规则优先、LLM 兜底，并输出准确率与混淆矩阵。当需要理解群消息意图时使用。",
+  "module": "wcm.classifier",
+  "entrypoints": {
+    "cli": ["classify"],
+    "python": "wcm.classifier.Classifier.classify_many"
+  },
+  "contracts": {
+    "input": "Message[]（wcm.bridge 输出）+ config/challenges.yaml",
+    "output": "Message[] 附加 intent/confidence/classifier/challenge_ref；评估报告 JSON",
+    "requires_human_review": false
+  },
+  "triggers": ["这条消息是什么意图", "分类群消息", "识别提问", "消息打标签", "准确率是多少"],
+  "capabilities": [
+    "8 类意图：submission/question/answer/discussion/announcement/resource/social/system",
+    "上下文特征：未答问题窗口、回答线索位置、教师/助教身份",
+    "置信度输出与 LLM 兜底（仅 <0.55 升级，失败自动回退）",
+    "评估：准确率、宏 F1、per-class P/R/F1、混淆矩阵"
+  ],
+  "boundaries": [
+    "不做情感分析、不做学生评价",
+    "不修改消息内容，只加标注",
+    "不保证跨语言/方言效果：词表为中文书面语，其他场景需重新校准"
+  ],
+  "requires": {
+    "python": ">=3.10",
+    "packages": [],
+    "env": ["WCM_LLM_BASE_URL", "WCM_LLM_API_KEY", "WCM_LLM_MODEL"]
+  },
+  "side_effects": ["--output 指定的评估 JSON"]
+}

@@ -1,0 +1,4766 @@
+{
+  "summary": {
+    "total": 96,
+    "complete": 91,
+    "incomplete": 5,
+    "by_challenge": {
+      "C1": {
+        "submissions": 17,
+        "complete": 17,
+        "incomplete": 0,
+        "coverage": 0.85
+      },
+      "C2": {
+        "submissions": 15,
+        "complete": 14,
+        "incomplete": 1,
+        "coverage": 0.7
+      },
+      "C3": {
+        "submissions": 17,
+        "complete": 17,
+        "incomplete": 0,
+        "coverage": 0.85
+      },
+      "C4": {
+        "submissions": 14,
+        "complete": 13,
+        "incomplete": 1,
+        "coverage": 0.65
+      },
+      "C5": {
+        "submissions": 16,
+        "complete": 15,
+        "incomplete": 1,
+        "coverage": 0.75
+      },
+      "C6": {
+        "submissions": 13,
+        "complete": 11,
+        "incomplete": 2,
+        "coverage": 0.55
+      },
+      "C7": {
+        "submissions": 4,
+        "complete": 4,
+        "incomplete": 0,
+        "coverage": 0.2
+      },
+      "C8": {
+        "submissions": 0,
+        "complete": 0,
+        "incomplete": 0,
+        "coverage": 0.0
+      }
+    },
+    "students": 20
+  },
+  "matrix": {
+    "challenges": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8"
+    ],
+    "rows": [
+      {
+        "student_id": "S01",
+        "student_name": "李瑞翔",
+        "C1": "✅",
+        "C2": "✅",
+        "C3": "✅",
+        "C4": "✅",
+        "C5": "✅",
+        "C6": "✅",
+        "C7": "—",
+        "C8": "—",
+        "complete_count": 6,
+        "completion_rate": 0.75
+      },
+      {
+        "student_id": "S02",
+        "student_name": "张雨桐",
+        "C1": "✅",
+        "C2": "⚠️",
+        "C3": "✅",
+        "C4": "✅",
+        "C5": "✅",
+        "C6": "✅",
+        "C7": "✅",
+        "C8": "—",
+        "complete_count": 6,
+        "completion_rate": 0.75
+      },
+      {
+        "student_id": "S03",
+        "student_name": "王浩然",
+        "C1": "✅",
+        "C2": "✅",
+        "C3": "✅",
+        "C4": "✅",
+        "C5": "✅",
+        "C6": "✅",
+        "C7": "✅",
+        "C8": "—",
+        "complete_count": 7,
+        "completion_rate": 0.875
+      },
+      {
+        "student_id": "S04",
+        "student_name": "陈思远",
+        "C1": "✅",
+        "C2": "✅",
+        "C3": "✅",
+        "C4": "✅",
+        "C5": "✅",
+        "C6": "✅",
+        "C7": "—",
+        "C8": "—",
+        "complete_count": 6,
+        "completion_rate": 0.75
+      },
+      {
+        "student_id": "S05",
+        "student_name": "刘子涵",
+        "C1": "✅",
+        "C2": "✅",
+        "C3": "✅",
+        "C4": "⚠️",
+        "C5": "✅",
+        "C6": "✅",
+        "C7": "✅",
+        "C8": "—",
+        "complete_count": 6,
+        "completion_rate": 0.75
+      },
+      {
+        "student_id": "S06",
+        "student_name": "赵晨曦",
+        "C1": "✅",
+        "C2": "✅",
+        "C3": "—",
+        "C4": "✅",
+        "C5": "✅",
+        "C6": "✅",
+        "C7": "—",
+        "C8": "—",
+        "complete_count": 5,
+        "completion_rate": 0.625
+      },
+      {
+        "student_id": "S07",
+        "student_name": "孙嘉怡",
+        "C1": "✅",
+        "C2": "—",
+        "C3": "✅",
+        "C4": "—",
+        "C5": "✅",
+        "C6": "✅",
+        "C7": "—",
+        "C8": "—",
+        "complete_count": 4,
+        "completion_rate": 0.5
+      },
+      {
+        "student_id": "S08",
+        "student_name": "周牧之",
+        "C1": "✅",
+        "C2": "✅",
+        "C3": "✅",
+        "C4": "✅",
+        "C5": "✅",
+        "C6": "✅",
+        "C7": "✅",
+        "C8": "—",
+        "complete_count": 7,
+        "completion_rate": 0.875
+      },
+      {
+        "student_id": "S09",
+        "student_name": "吴梓萱",
+        "C1": "✅",
+        "C2": "✅",
+        "C3": "✅",
+        "C4": "✅",
+        "C5": "⚠️",
+        "C6": "✅",
+        "C7": "—",
+        "C8": "—",
+        "complete_count": 5,
+        "completion_rate": 0.625
+      },
+      {
+        "student_id": "S10",
+        "student_name": "郑博文",
+        "C1": "✅",
+        "C2": "✅",
+        "C3": "✅",
+        "C4": "✅",
+        "C5": "✅",
+        "C6": "✅",
+        "C7": "—",
+        "C8": "—",
+        "complete_count": 6,
+        "completion_rate": 0.75
+      },
+      {
+        "student_id": "S11",
+        "student_name": "冯乐言",
+        "C1": "✅",
+        "C2": "✅",
+        "C3": "✅",
+        "C4": "✅",
+        "C5": "✅",
+        "C6": "⚠️",
+        "C7": "—",
+        "C8": "—",
+        "complete_count": 5,
+        "completion_rate": 0.625
+      },
+      {
+        "student_id": "S12",
+        "student_name": "陈嘉禾",
+        "C1": "✅",
+        "C2": "✅",
+        "C3": "✅",
+        "C4": "✅",
+        "C5": "✅",
+        "C6": "✅",
+        "C7": "—",
+        "C8": "—",
+        "complete_count": 6,
+        "completion_rate": 0.75
+      },
+      {
+        "student_id": "S13",
+        "student_name": "林暮雪",
+        "C1": "✅",
+        "C2": "✅",
+        "C3": "✅",
+        "C4": "✅",
+        "C5": "✅",
+        "C6": "⚠️",
+        "C7": "—",
+        "C8": "—",
+        "complete_count": 5,
+        "completion_rate": 0.625
+      },
+      {
+        "student_id": "S14",
+        "student_name": "何书宁",
+        "C1": "✅",
+        "C2": "✅",
+        "C3": "✅",
+        "C4": "—",
+        "C5": "✅",
+        "C6": "—",
+        "C7": "—",
+        "C8": "—",
+        "complete_count": 4,
+        "completion_rate": 0.5
+      },
+      {
+        "student_id": "S15",
+        "student_name": "高远航",
+        "C1": "—",
+        "C2": "—",
+        "C3": "—",
+        "C4": "—",
+        "C5": "—",
+        "C6": "—",
+        "C7": "—",
+        "C8": "—",
+        "complete_count": 0,
+        "completion_rate": 0.0
+      },
+      {
+        "student_id": "S16",
+        "student_name": "罗清和",
+        "C1": "✅",
+        "C2": "✅",
+        "C3": "✅",
+        "C4": "✅",
+        "C5": "✅",
+        "C6": "—",
+        "C7": "—",
+        "C8": "—",
+        "complete_count": 5,
+        "completion_rate": 0.625
+      },
+      {
+        "student_id": "S17",
+        "student_name": "谢知微",
+        "C1": "—",
+        "C2": "—",
+        "C3": "✅",
+        "C4": "—",
+        "C5": "—",
+        "C6": "—",
+        "C7": "—",
+        "C8": "—",
+        "complete_count": 1,
+        "completion_rate": 0.125
+      },
+      {
+        "student_id": "S18",
+        "student_name": "唐予安",
+        "C1": "✅",
+        "C2": "✅",
+        "C3": "✅",
+        "C4": "✅",
+        "C5": "✅",
+        "C6": "—",
+        "C7": "—",
+        "C8": "—",
+        "complete_count": 5,
+        "completion_rate": 0.625
+      },
+      {
+        "student_id": "S19",
+        "student_name": "邓亦舟",
+        "C1": "✅",
+        "C2": "—",
+        "C3": "✅",
+        "C4": "—",
+        "C5": "—",
+        "C6": "—",
+        "C7": "—",
+        "C8": "—",
+        "complete_count": 2,
+        "completion_rate": 0.25
+      },
+      {
+        "student_id": "S20",
+        "student_name": "蒋南星",
+        "C1": "—",
+        "C2": "—",
+        "C3": "—",
+        "C4": "—",
+        "C5": "—",
+        "C6": "—",
+        "C7": "—",
+        "C8": "—",
+        "complete_count": 0,
+        "completion_rate": 0.0
+      }
+    ],
+    "legend": {
+      "✅": "完整提交",
+      "⚠️": "文件不齐或仅部分提交",
+      "—": "未提交"
+    }
+  },
+  "missing": [
+    {
+      "challenge_id": "C1",
+      "student_id": "S15",
+      "student_name": "高远航",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-10-25"
+    },
+    {
+      "challenge_id": "C1",
+      "student_id": "S17",
+      "student_name": "谢知微",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-10-25"
+    },
+    {
+      "challenge_id": "C1",
+      "student_id": "S20",
+      "student_name": "蒋南星",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-10-25"
+    },
+    {
+      "challenge_id": "C2",
+      "student_id": "S02",
+      "student_name": "张雨桐",
+      "state": "incomplete",
+      "detail": "missing AI日志, 拿来说明",
+      "due_date": "2026-11-01"
+    },
+    {
+      "challenge_id": "C2",
+      "student_id": "S07",
+      "student_name": "孙嘉怡",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-01"
+    },
+    {
+      "challenge_id": "C2",
+      "student_id": "S15",
+      "student_name": "高远航",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-01"
+    },
+    {
+      "challenge_id": "C2",
+      "student_id": "S17",
+      "student_name": "谢知微",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-01"
+    },
+    {
+      "challenge_id": "C2",
+      "student_id": "S19",
+      "student_name": "邓亦舟",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-01"
+    },
+    {
+      "challenge_id": "C2",
+      "student_id": "S20",
+      "student_name": "蒋南星",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-01"
+    },
+    {
+      "challenge_id": "C3",
+      "student_id": "S06",
+      "student_name": "赵晨曦",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-08"
+    },
+    {
+      "challenge_id": "C3",
+      "student_id": "S15",
+      "student_name": "高远航",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-08"
+    },
+    {
+      "challenge_id": "C3",
+      "student_id": "S20",
+      "student_name": "蒋南星",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-08"
+    },
+    {
+      "challenge_id": "C4",
+      "student_id": "S05",
+      "student_name": "刘子涵",
+      "state": "incomplete",
+      "detail": "missing AI日志, 拿来说明",
+      "due_date": "2026-11-15"
+    },
+    {
+      "challenge_id": "C4",
+      "student_id": "S07",
+      "student_name": "孙嘉怡",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-15"
+    },
+    {
+      "challenge_id": "C4",
+      "student_id": "S14",
+      "student_name": "何书宁",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-15"
+    },
+    {
+      "challenge_id": "C4",
+      "student_id": "S15",
+      "student_name": "高远航",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-15"
+    },
+    {
+      "challenge_id": "C4",
+      "student_id": "S17",
+      "student_name": "谢知微",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-15"
+    },
+    {
+      "challenge_id": "C4",
+      "student_id": "S19",
+      "student_name": "邓亦舟",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-15"
+    },
+    {
+      "challenge_id": "C4",
+      "student_id": "S20",
+      "student_name": "蒋南星",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-15"
+    },
+    {
+      "challenge_id": "C5",
+      "student_id": "S09",
+      "student_name": "吴梓萱",
+      "state": "incomplete",
+      "detail": "missing 拿来说明",
+      "due_date": "2026-11-22"
+    },
+    {
+      "challenge_id": "C5",
+      "student_id": "S15",
+      "student_name": "高远航",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-22"
+    },
+    {
+      "challenge_id": "C5",
+      "student_id": "S17",
+      "student_name": "谢知微",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-22"
+    },
+    {
+      "challenge_id": "C5",
+      "student_id": "S19",
+      "student_name": "邓亦舟",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-22"
+    },
+    {
+      "challenge_id": "C5",
+      "student_id": "S20",
+      "student_name": "蒋南星",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-22"
+    },
+    {
+      "challenge_id": "C6",
+      "student_id": "S11",
+      "student_name": "冯乐言",
+      "state": "incomplete",
+      "detail": "missing AI日志, 拿来说明",
+      "due_date": "2026-11-29"
+    },
+    {
+      "challenge_id": "C6",
+      "student_id": "S13",
+      "student_name": "林暮雪",
+      "state": "incomplete",
+      "detail": "missing 拿来说明",
+      "due_date": "2026-11-29"
+    },
+    {
+      "challenge_id": "C6",
+      "student_id": "S14",
+      "student_name": "何书宁",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-29"
+    },
+    {
+      "challenge_id": "C6",
+      "student_id": "S15",
+      "student_name": "高远航",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-29"
+    },
+    {
+      "challenge_id": "C6",
+      "student_id": "S16",
+      "student_name": "罗清和",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-29"
+    },
+    {
+      "challenge_id": "C6",
+      "student_id": "S17",
+      "student_name": "谢知微",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-29"
+    },
+    {
+      "challenge_id": "C6",
+      "student_id": "S18",
+      "student_name": "唐予安",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-29"
+    },
+    {
+      "challenge_id": "C6",
+      "student_id": "S19",
+      "student_name": "邓亦舟",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-29"
+    },
+    {
+      "challenge_id": "C6",
+      "student_id": "S20",
+      "student_name": "蒋南星",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-11-29"
+    },
+    {
+      "challenge_id": "C7",
+      "student_id": "S01",
+      "student_name": "李瑞翔",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-04"
+    },
+    {
+      "challenge_id": "C7",
+      "student_id": "S04",
+      "student_name": "陈思远",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-04"
+    },
+    {
+      "challenge_id": "C7",
+      "student_id": "S06",
+      "student_name": "赵晨曦",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-04"
+    },
+    {
+      "challenge_id": "C7",
+      "student_id": "S07",
+      "student_name": "孙嘉怡",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-04"
+    },
+    {
+      "challenge_id": "C7",
+      "student_id": "S09",
+      "student_name": "吴梓萱",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-04"
+    },
+    {
+      "challenge_id": "C7",
+      "student_id": "S10",
+      "student_name": "郑博文",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-04"
+    },
+    {
+      "challenge_id": "C7",
+      "student_id": "S11",
+      "student_name": "冯乐言",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-04"
+    },
+    {
+      "challenge_id": "C7",
+      "student_id": "S12",
+      "student_name": "陈嘉禾",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-04"
+    },
+    {
+      "challenge_id": "C7",
+      "student_id": "S13",
+      "student_name": "林暮雪",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-04"
+    },
+    {
+      "challenge_id": "C7",
+      "student_id": "S14",
+      "student_name": "何书宁",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-04"
+    },
+    {
+      "challenge_id": "C7",
+      "student_id": "S15",
+      "student_name": "高远航",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-04"
+    },
+    {
+      "challenge_id": "C7",
+      "student_id": "S16",
+      "student_name": "罗清和",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-04"
+    },
+    {
+      "challenge_id": "C7",
+      "student_id": "S17",
+      "student_name": "谢知微",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-04"
+    },
+    {
+      "challenge_id": "C7",
+      "student_id": "S18",
+      "student_name": "唐予安",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-04"
+    },
+    {
+      "challenge_id": "C7",
+      "student_id": "S19",
+      "student_name": "邓亦舟",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-04"
+    },
+    {
+      "challenge_id": "C7",
+      "student_id": "S20",
+      "student_name": "蒋南星",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-04"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S01",
+      "student_name": "李瑞翔",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S02",
+      "student_name": "张雨桐",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S03",
+      "student_name": "王浩然",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S04",
+      "student_name": "陈思远",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S05",
+      "student_name": "刘子涵",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S06",
+      "student_name": "赵晨曦",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S07",
+      "student_name": "孙嘉怡",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S08",
+      "student_name": "周牧之",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S09",
+      "student_name": "吴梓萱",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S10",
+      "student_name": "郑博文",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S11",
+      "student_name": "冯乐言",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S12",
+      "student_name": "陈嘉禾",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S13",
+      "student_name": "林暮雪",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S14",
+      "student_name": "何书宁",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S15",
+      "student_name": "高远航",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S16",
+      "student_name": "罗清和",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S17",
+      "student_name": "谢知微",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S18",
+      "student_name": "唐予安",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S19",
+      "student_name": "邓亦舟",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    },
+    {
+      "challenge_id": "C8",
+      "student_id": "S20",
+      "student_name": "蒋南星",
+      "state": "missing",
+      "detail": "no submission at all",
+      "due_date": "2026-12-31"
+    }
+  ],
+  "items": [
+    {
+      "submission_id": "sub_S02_C1_202610201706",
+      "student_id": "S02",
+      "student_name": "张雨桐",
+      "challenge_id": "C1",
+      "timestamp": "2026-10-20T17:06:00+08:00",
+      "files": [
+        {
+          "name": "张雨桐_C1_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/张雨桐/张雨桐_C1_拿来说明.md"
+        },
+        {
+          "name": "张雨桐_C1_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/张雨桐/张雨桐_C1_产出.md"
+        },
+        {
+          "name": "张雨桐_C1_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/张雨桐/张雨桐_C1_AI日志.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00021",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S06_C1_202610201841",
+      "student_id": "S06",
+      "student_name": "赵晨曦",
+      "challenge_id": "C1",
+      "timestamp": "2026-10-20T18:41:00+08:00",
+      "files": [
+        {
+          "name": "赵晨曦_C1_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/赵晨曦/赵晨曦_C1_拿来说明.md"
+        },
+        {
+          "name": "赵晨曦_C1_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/赵晨曦/赵晨曦_C1_AI日志.md"
+        },
+        {
+          "name": "赵晨曦_C1_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/赵晨曦/赵晨曦_C1_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00025",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S01_C1_202610202340",
+      "student_id": "S01",
+      "student_name": "李瑞翔",
+      "challenge_id": "C1",
+      "timestamp": "2026-10-20T23:40:00+08:00",
+      "files": [
+        {
+          "name": "李瑞翔_C1_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/李瑞翔/李瑞翔_C1_产出.md"
+        },
+        {
+          "name": "李瑞翔_C1_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/李瑞翔/李瑞翔_C1_AI日志.md"
+        },
+        {
+          "name": "李瑞翔_C1_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/李瑞翔/李瑞翔_C1_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00031",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S08_C1_202610211819",
+      "student_id": "S08",
+      "student_name": "周牧之",
+      "challenge_id": "C1",
+      "timestamp": "2026-10-21T18:19:00+08:00",
+      "files": [
+        {
+          "name": "周牧之_C1_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/周牧之/周牧之_C1_拿来说明.md"
+        },
+        {
+          "name": "周牧之_C1_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/周牧之/周牧之_C1_产出.md"
+        },
+        {
+          "name": "周牧之_C1_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/周牧之/周牧之_C1_AI日志.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00035",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S18_C1_202610212148",
+      "student_id": "S18",
+      "student_name": "唐予安",
+      "challenge_id": "C1",
+      "timestamp": "2026-10-21T21:48:00+08:00",
+      "files": [
+        {
+          "name": "唐予安_C1_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/唐予安/唐予安_C1_产出.md"
+        },
+        {
+          "name": "唐予安_C1_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/唐予安/唐予安_C1_拿来说明.md"
+        },
+        {
+          "name": "唐予安_C1_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/唐予安/唐予安_C1_AI日志.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00042",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S10_C1_202610212253",
+      "student_id": "S10",
+      "student_name": "郑博文",
+      "challenge_id": "C1",
+      "timestamp": "2026-10-21T22:53:00+08:00",
+      "files": [
+        {
+          "name": "郑博文_C1_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/郑博文/郑博文_C1_AI日志.md"
+        },
+        {
+          "name": "郑博文_C1_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/郑博文/郑博文_C1_产出.md"
+        },
+        {
+          "name": "郑博文_C1_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/郑博文/郑博文_C1_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00050",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S13_C1_202610221615",
+      "student_id": "S13",
+      "student_name": "林暮雪",
+      "challenge_id": "C1",
+      "timestamp": "2026-10-22T16:15:00+08:00",
+      "files": [
+        {
+          "name": "林暮雪_C1_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/林暮雪/林暮雪_C1_产出.md"
+        },
+        {
+          "name": "林暮雪_C1_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/林暮雪/林暮雪_C1_AI日志.md"
+        },
+        {
+          "name": "林暮雪_C1_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/林暮雪/林暮雪_C1_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00063",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S07_C1_202610221638",
+      "student_id": "S07",
+      "student_name": "孙嘉怡",
+      "challenge_id": "C1",
+      "timestamp": "2026-10-22T16:38:00+08:00",
+      "files": [
+        {
+          "name": "孙嘉怡_C1_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/孙嘉怡/孙嘉怡_C1_拿来说明.md"
+        },
+        {
+          "name": "孙嘉怡_C1_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/孙嘉怡/孙嘉怡_C1_产出.md"
+        },
+        {
+          "name": "孙嘉怡_C1_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/孙嘉怡/孙嘉怡_C1_AI日志.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00066",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S16_C1_202610231456",
+      "student_id": "S16",
+      "student_name": "罗清和",
+      "challenge_id": "C1",
+      "timestamp": "2026-10-23T14:56:00+08:00",
+      "files": [
+        {
+          "name": "罗清和_C1_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/罗清和/罗清和_C1_拿来说明.md"
+        },
+        {
+          "name": "罗清和_C1_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/罗清和/罗清和_C1_AI日志.md"
+        },
+        {
+          "name": "罗清和_C1_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/罗清和/罗清和_C1_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00076",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S04_C1_202610232056",
+      "student_id": "S04",
+      "student_name": "陈思远",
+      "challenge_id": "C1",
+      "timestamp": "2026-10-23T20:56:00+08:00",
+      "files": [
+        {
+          "name": "陈思远_C1_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/陈思远/陈思远_C1_产出.md"
+        },
+        {
+          "name": "陈思远_C1_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈思远/陈思远_C1_拿来说明.md"
+        },
+        {
+          "name": "陈思远_C1_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈思远/陈思远_C1_AI日志.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00081",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S09_C1_202610232135",
+      "student_id": "S09",
+      "student_name": "吴梓萱",
+      "challenge_id": "C1",
+      "timestamp": "2026-10-23T21:35:00+08:00",
+      "files": [
+        {
+          "name": "吴梓萱_C1_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/吴梓萱/吴梓萱_C1_产出.md"
+        },
+        {
+          "name": "吴梓萱_C1_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/吴梓萱/吴梓萱_C1_AI日志.md"
+        },
+        {
+          "name": "吴梓萱_C1_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/吴梓萱/吴梓萱_C1_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00088",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S03_C1_202610241408",
+      "student_id": "S03",
+      "student_name": "王浩然",
+      "challenge_id": "C1",
+      "timestamp": "2026-10-24T14:08:00+08:00",
+      "files": [
+        {
+          "name": "王浩然_C1_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/王浩然/王浩然_C1_AI日志.md"
+        },
+        {
+          "name": "王浩然_C1_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/王浩然/王浩然_C1_产出.md"
+        },
+        {
+          "name": "王浩然_C1_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/王浩然/王浩然_C1_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00095",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S14_C1_202610241929",
+      "student_id": "S14",
+      "student_name": "何书宁",
+      "challenge_id": "C1",
+      "timestamp": "2026-10-24T19:29:00+08:00",
+      "files": [
+        {
+          "name": "何书宁_C1_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/何书宁/何书宁_C1_拿来说明.md"
+        },
+        {
+          "name": "何书宁_C1_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/何书宁/何书宁_C1_AI日志.md"
+        },
+        {
+          "name": "何书宁_C1_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/何书宁/何书宁_C1_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00102",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S11_C1_202610242033",
+      "student_id": "S11",
+      "student_name": "冯乐言",
+      "challenge_id": "C1",
+      "timestamp": "2026-10-24T20:33:00+08:00",
+      "files": [
+        {
+          "name": "冯乐言_C1_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/冯乐言/冯乐言_C1_AI日志.md"
+        },
+        {
+          "name": "冯乐言_C1_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/冯乐言/冯乐言_C1_拿来说明.md"
+        },
+        {
+          "name": "冯乐言_C1_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/冯乐言/冯乐言_C1_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00106",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S05_C1_202610242130",
+      "student_id": "S05",
+      "student_name": "刘子涵",
+      "challenge_id": "C1",
+      "timestamp": "2026-10-24T21:30:00+08:00",
+      "files": [
+        {
+          "name": "刘子涵_C1_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/刘子涵/刘子涵_C1_拿来说明.md"
+        },
+        {
+          "name": "刘子涵_C1_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/刘子涵/刘子涵_C1_AI日志.md"
+        },
+        {
+          "name": "刘子涵_C1_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/刘子涵/刘子涵_C1_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00109",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S19_C1_202610251840",
+      "student_id": "S19",
+      "student_name": "邓亦舟",
+      "challenge_id": "C1",
+      "timestamp": "2026-10-25T18:40:00+08:00",
+      "files": [
+        {
+          "name": "邓亦舟_C1_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/邓亦舟/邓亦舟_C1_产出.md"
+        },
+        {
+          "name": "邓亦舟_C1_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/邓亦舟/邓亦舟_C1_拿来说明.md"
+        },
+        {
+          "name": "邓亦舟_C1_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/邓亦舟/邓亦舟_C1_AI日志.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00116",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S12_C1_202610252242",
+      "student_id": "S12",
+      "student_name": "陈嘉禾",
+      "challenge_id": "C1",
+      "timestamp": "2026-10-25T22:42:00+08:00",
+      "files": [
+        {
+          "name": "陈嘉禾_C1_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/陈嘉禾/陈嘉禾_C1_产出.md"
+        },
+        {
+          "name": "陈嘉禾_C1_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈嘉禾/陈嘉禾_C1_AI日志.md"
+        },
+        {
+          "name": "陈嘉禾_C1_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈嘉禾/陈嘉禾_C1_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00119",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S03_C2_202610272026",
+      "student_id": "S03",
+      "student_name": "王浩然",
+      "challenge_id": "C2",
+      "timestamp": "2026-10-27T20:26:00+08:00",
+      "files": [
+        {
+          "name": "王浩然_C2_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/王浩然/王浩然_C2_拿来说明.md"
+        },
+        {
+          "name": "王浩然_C2_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/王浩然/王浩然_C2_AI日志.md"
+        },
+        {
+          "name": "王浩然_C2_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/王浩然/王浩然_C2_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00136",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S08_C2_202610281723",
+      "student_id": "S08",
+      "student_name": "周牧之",
+      "challenge_id": "C2",
+      "timestamp": "2026-10-28T17:23:00+08:00",
+      "files": [
+        {
+          "name": "周牧之_C2_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/周牧之/周牧之_C2_拿来说明.md"
+        },
+        {
+          "name": "周牧之_C2_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/周牧之/周牧之_C2_产出.md"
+        },
+        {
+          "name": "周牧之_C2_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/周牧之/周牧之_C2_AI日志.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00148",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S04_C2_202610282116",
+      "student_id": "S04",
+      "student_name": "陈思远",
+      "challenge_id": "C2",
+      "timestamp": "2026-10-28T21:16:00+08:00",
+      "files": [
+        {
+          "name": "陈思远_C2_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/陈思远/陈思远_C2_产出.md"
+        },
+        {
+          "name": "陈思远_C2_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈思远/陈思远_C2_AI日志.md"
+        },
+        {
+          "name": "陈思远_C2_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈思远/陈思远_C2_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00156",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S01_C2_202610291603",
+      "student_id": "S01",
+      "student_name": "李瑞翔",
+      "challenge_id": "C2",
+      "timestamp": "2026-10-29T16:03:00+08:00",
+      "files": [
+        {
+          "name": "李瑞翔_C2_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/李瑞翔/李瑞翔_C2_拿来说明.md"
+        },
+        {
+          "name": "李瑞翔_C2_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/李瑞翔/李瑞翔_C2_产出.md"
+        },
+        {
+          "name": "李瑞翔_C2_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/李瑞翔/李瑞翔_C2_AI日志.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00172",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S11_C2_202610292056",
+      "student_id": "S11",
+      "student_name": "冯乐言",
+      "challenge_id": "C2",
+      "timestamp": "2026-10-29T20:56:00+08:00",
+      "files": [
+        {
+          "name": "冯乐言_C2_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/冯乐言/冯乐言_C2_AI日志.md"
+        },
+        {
+          "name": "冯乐言_C2_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/冯乐言/冯乐言_C2_产出.md"
+        },
+        {
+          "name": "冯乐言_C2_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/冯乐言/冯乐言_C2_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00177",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S10_C2_202610292212",
+      "student_id": "S10",
+      "student_name": "郑博文",
+      "challenge_id": "C2",
+      "timestamp": "2026-10-29T22:12:00+08:00",
+      "files": [
+        {
+          "name": "郑博文_C2_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/郑博文/郑博文_C2_AI日志.md"
+        },
+        {
+          "name": "郑博文_C2_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/郑博文/郑博文_C2_产出.md"
+        },
+        {
+          "name": "郑博文_C2_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/郑博文/郑博文_C2_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00181",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S18_C2_202610311454",
+      "student_id": "S18",
+      "student_name": "唐予安",
+      "challenge_id": "C2",
+      "timestamp": "2026-10-31T14:54:00+08:00",
+      "files": [
+        {
+          "name": "唐予安_C2_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/唐予安/唐予安_C2_AI日志.md"
+        },
+        {
+          "name": "唐予安_C2_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/唐予安/唐予安_C2_拿来说明.md"
+        },
+        {
+          "name": "唐予安_C2_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/唐予安/唐予安_C2_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00196",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S06_C2_202610311608",
+      "student_id": "S06",
+      "student_name": "赵晨曦",
+      "challenge_id": "C2",
+      "timestamp": "2026-10-31T16:08:00+08:00",
+      "files": [
+        {
+          "name": "赵晨曦_C2_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/赵晨曦/赵晨曦_C2_产出.md"
+        },
+        {
+          "name": "赵晨曦_C2_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/赵晨曦/赵晨曦_C2_拿来说明.md"
+        },
+        {
+          "name": "赵晨曦_C2_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/赵晨曦/赵晨曦_C2_AI日志.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00201",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S12_C2_202610311939",
+      "student_id": "S12",
+      "student_name": "陈嘉禾",
+      "challenge_id": "C2",
+      "timestamp": "2026-10-31T19:39:00+08:00",
+      "files": [
+        {
+          "name": "陈嘉禾_C2_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈嘉禾/陈嘉禾_C2_拿来说明.md"
+        },
+        {
+          "name": "陈嘉禾_C2_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈嘉禾/陈嘉禾_C2_AI日志.md"
+        },
+        {
+          "name": "陈嘉禾_C2_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/陈嘉禾/陈嘉禾_C2_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00204",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S16_C2_202611011501",
+      "student_id": "S16",
+      "student_name": "罗清和",
+      "challenge_id": "C2",
+      "timestamp": "2026-11-01T15:01:00+08:00",
+      "files": [
+        {
+          "name": "罗清和_C2_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/罗清和/罗清和_C2_AI日志.md"
+        },
+        {
+          "name": "罗清和_C2_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/罗清和/罗清和_C2_拿来说明.md"
+        },
+        {
+          "name": "罗清和_C2_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/罗清和/罗清和_C2_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00211",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S14_C2_202611011521",
+      "student_id": "S14",
+      "student_name": "何书宁",
+      "challenge_id": "C2",
+      "timestamp": "2026-11-01T15:21:00+08:00",
+      "files": [
+        {
+          "name": "何书宁_C2_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/何书宁/何书宁_C2_AI日志.md"
+        },
+        {
+          "name": "何书宁_C2_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/何书宁/何书宁_C2_产出.md"
+        },
+        {
+          "name": "何书宁_C2_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/何书宁/何书宁_C2_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00214",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S09_C2_202611011657",
+      "student_id": "S09",
+      "student_name": "吴梓萱",
+      "challenge_id": "C2",
+      "timestamp": "2026-11-01T16:57:00+08:00",
+      "files": [
+        {
+          "name": "吴梓萱_C2_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/吴梓萱/吴梓萱_C2_拿来说明.md"
+        },
+        {
+          "name": "吴梓萱_C2_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/吴梓萱/吴梓萱_C2_AI日志.md"
+        },
+        {
+          "name": "吴梓萱_C2_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/吴梓萱/吴梓萱_C2_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00217",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S13_C2_202611011900",
+      "student_id": "S13",
+      "student_name": "林暮雪",
+      "challenge_id": "C2",
+      "timestamp": "2026-11-01T19:00:00+08:00",
+      "files": [
+        {
+          "name": "林暮雪_C2_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/林暮雪/林暮雪_C2_产出.md"
+        },
+        {
+          "name": "林暮雪_C2_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/林暮雪/林暮雪_C2_AI日志.md"
+        },
+        {
+          "name": "林暮雪_C2_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/林暮雪/林暮雪_C2_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00223",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S05_C2_202611012001",
+      "student_id": "S05",
+      "student_name": "刘子涵",
+      "challenge_id": "C2",
+      "timestamp": "2026-11-01T20:01:00+08:00",
+      "files": [
+        {
+          "name": "刘子涵_C2_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/刘子涵/刘子涵_C2_拿来说明.md"
+        },
+        {
+          "name": "刘子涵_C2_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/刘子涵/刘子涵_C2_产出.md"
+        },
+        {
+          "name": "刘子涵_C2_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/刘子涵/刘子涵_C2_AI日志.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00226",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S02_C2_202611012230",
+      "student_id": "S02",
+      "student_name": "张雨桐",
+      "challenge_id": "C2",
+      "timestamp": "2026-11-01T22:30:00+08:00",
+      "files": [
+        {
+          "name": "张雨桐_C2_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/张雨桐/张雨桐_C2_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "incomplete",
+      "source_msg_id": "m00231",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "产出"
+      ],
+      "missing_kinds": [
+        "AI日志",
+        "拿来说明"
+      ],
+      "complete": false
+    },
+    {
+      "submission_id": "sub_S17_C3_202611032013",
+      "student_id": "S17",
+      "student_name": "谢知微",
+      "challenge_id": "C3",
+      "timestamp": "2026-11-03T20:13:00+08:00",
+      "files": [
+        {
+          "name": "谢知微_C3_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/谢知微/谢知微_C3_AI日志.md"
+        },
+        {
+          "name": "谢知微_C3_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/谢知微/谢知微_C3_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00250",
+      "required_kinds": [
+        "产出",
+        "AI日志"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S02_C3_202611032301",
+      "student_id": "S02",
+      "student_name": "张雨桐",
+      "challenge_id": "C3",
+      "timestamp": "2026-11-03T23:01:00+08:00",
+      "files": [
+        {
+          "name": "张雨桐_C3_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/张雨桐/张雨桐_C3_产出.md"
+        },
+        {
+          "name": "张雨桐_C3_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/张雨桐/张雨桐_C3_AI日志.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00257",
+      "required_kinds": [
+        "产出",
+        "AI日志"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S19_C3_202611041559",
+      "student_id": "S19",
+      "student_name": "邓亦舟",
+      "challenge_id": "C3",
+      "timestamp": "2026-11-04T15:59:00+08:00",
+      "files": [
+        {
+          "name": "邓亦舟_C3_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/邓亦舟/邓亦舟_C3_AI日志.md"
+        },
+        {
+          "name": "邓亦舟_C3_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/邓亦舟/邓亦舟_C3_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00266",
+      "required_kinds": [
+        "产出",
+        "AI日志"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S07_C3_202611051402",
+      "student_id": "S07",
+      "student_name": "孙嘉怡",
+      "challenge_id": "C3",
+      "timestamp": "2026-11-05T14:02:00+08:00",
+      "files": [
+        {
+          "name": "孙嘉怡_C3_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/孙嘉怡/孙嘉怡_C3_AI日志.md"
+        },
+        {
+          "name": "孙嘉怡_C3_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/孙嘉怡/孙嘉怡_C3_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00273",
+      "required_kinds": [
+        "产出",
+        "AI日志"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S11_C3_202611051404",
+      "student_id": "S11",
+      "student_name": "冯乐言",
+      "challenge_id": "C3",
+      "timestamp": "2026-11-05T14:04:00+08:00",
+      "files": [
+        {
+          "name": "冯乐言_C3_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/冯乐言/冯乐言_C3_产出.md"
+        },
+        {
+          "name": "冯乐言_C3_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/冯乐言/冯乐言_C3_AI日志.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00274",
+      "required_kinds": [
+        "产出",
+        "AI日志"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S13_C3_202611051408",
+      "student_id": "S13",
+      "student_name": "林暮雪",
+      "challenge_id": "C3",
+      "timestamp": "2026-11-05T14:08:00+08:00",
+      "files": [
+        {
+          "name": "林暮雪_C3_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/林暮雪/林暮雪_C3_产出.md"
+        },
+        {
+          "name": "林暮雪_C3_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/林暮雪/林暮雪_C3_AI日志.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00275",
+      "required_kinds": [
+        "产出",
+        "AI日志"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S12_C3_202611051721",
+      "student_id": "S12",
+      "student_name": "陈嘉禾",
+      "challenge_id": "C3",
+      "timestamp": "2026-11-05T17:21:00+08:00",
+      "files": [
+        {
+          "name": "陈嘉禾_C3_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈嘉禾/陈嘉禾_C3_AI日志.md"
+        },
+        {
+          "name": "陈嘉禾_C3_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/陈嘉禾/陈嘉禾_C3_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00285",
+      "required_kinds": [
+        "产出",
+        "AI日志"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S01_C3_202611051839",
+      "student_id": "S01",
+      "student_name": "李瑞翔",
+      "challenge_id": "C3",
+      "timestamp": "2026-11-05T18:39:00+08:00",
+      "files": [
+        {
+          "name": "李瑞翔_C3_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/李瑞翔/李瑞翔_C3_AI日志.md"
+        },
+        {
+          "name": "李瑞翔_C3_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/李瑞翔/李瑞翔_C3_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00288",
+      "required_kinds": [
+        "产出",
+        "AI日志"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S05_C3_202611052036",
+      "student_id": "S05",
+      "student_name": "刘子涵",
+      "challenge_id": "C3",
+      "timestamp": "2026-11-05T20:36:00+08:00",
+      "files": [
+        {
+          "name": "刘子涵_C3_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/刘子涵/刘子涵_C3_AI日志.md"
+        },
+        {
+          "name": "刘子涵_C3_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/刘子涵/刘子涵_C3_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00293",
+      "required_kinds": [
+        "产出",
+        "AI日志"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S09_C3_202611061959",
+      "student_id": "S09",
+      "student_name": "吴梓萱",
+      "challenge_id": "C3",
+      "timestamp": "2026-11-06T19:59:00+08:00",
+      "files": [
+        {
+          "name": "吴梓萱_C3_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/吴梓萱/吴梓萱_C3_AI日志.md"
+        },
+        {
+          "name": "吴梓萱_C3_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/吴梓萱/吴梓萱_C3_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00306",
+      "required_kinds": [
+        "产出",
+        "AI日志"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S08_C3_202611071515",
+      "student_id": "S08",
+      "student_name": "周牧之",
+      "challenge_id": "C3",
+      "timestamp": "2026-11-07T15:15:00+08:00",
+      "files": [
+        {
+          "name": "周牧之_C3_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/周牧之/周牧之_C3_AI日志.md"
+        },
+        {
+          "name": "周牧之_C3_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/周牧之/周牧之_C3_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00315",
+      "required_kinds": [
+        "产出",
+        "AI日志"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S04_C3_202611071739",
+      "student_id": "S04",
+      "student_name": "陈思远",
+      "challenge_id": "C3",
+      "timestamp": "2026-11-07T17:39:00+08:00",
+      "files": [
+        {
+          "name": "陈思远_C3_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈思远/陈思远_C3_AI日志.md"
+        },
+        {
+          "name": "陈思远_C3_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/陈思远/陈思远_C3_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00317",
+      "required_kinds": [
+        "产出",
+        "AI日志"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S16_C3_202611072004",
+      "student_id": "S16",
+      "student_name": "罗清和",
+      "challenge_id": "C3",
+      "timestamp": "2026-11-07T20:04:00+08:00",
+      "files": [
+        {
+          "name": "罗清和_C3_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/罗清和/罗清和_C3_产出.md"
+        },
+        {
+          "name": "罗清和_C3_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/罗清和/罗清和_C3_AI日志.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00321",
+      "required_kinds": [
+        "产出",
+        "AI日志"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S18_C3_202611072339",
+      "student_id": "S18",
+      "student_name": "唐予安",
+      "challenge_id": "C3",
+      "timestamp": "2026-11-07T23:39:00+08:00",
+      "files": [
+        {
+          "name": "唐予安_C3_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/唐予安/唐予安_C3_产出.md"
+        },
+        {
+          "name": "唐予安_C3_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/唐予安/唐予安_C3_AI日志.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00326",
+      "required_kinds": [
+        "产出",
+        "AI日志"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S10_C3_202611072350",
+      "student_id": "S10",
+      "student_name": "郑博文",
+      "challenge_id": "C3",
+      "timestamp": "2026-11-07T23:50:00+08:00",
+      "files": [
+        {
+          "name": "郑博文_C3_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/郑博文/郑博文_C3_AI日志.md"
+        },
+        {
+          "name": "郑博文_C3_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/郑博文/郑博文_C3_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00327",
+      "required_kinds": [
+        "产出",
+        "AI日志"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S03_C3_202611081905",
+      "student_id": "S03",
+      "student_name": "王浩然",
+      "challenge_id": "C3",
+      "timestamp": "2026-11-08T19:05:00+08:00",
+      "files": [
+        {
+          "name": "王浩然_C3_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/王浩然/王浩然_C3_产出.md"
+        },
+        {
+          "name": "王浩然_C3_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/王浩然/王浩然_C3_AI日志.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00332",
+      "required_kinds": [
+        "产出",
+        "AI日志"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S14_C3_202611081929",
+      "student_id": "S14",
+      "student_name": "何书宁",
+      "challenge_id": "C3",
+      "timestamp": "2026-11-08T19:29:00+08:00",
+      "files": [
+        {
+          "name": "何书宁_C3_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/何书宁/何书宁_C3_AI日志.md"
+        },
+        {
+          "name": "何书宁_C3_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/何书宁/何书宁_C3_产出.md"
+        }
+      ],
+      "level_claimed": "Bronze",
+      "status": "received",
+      "source_msg_id": "m00334",
+      "required_kinds": [
+        "产出",
+        "AI日志"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S18_C4_202611102057",
+      "student_id": "S18",
+      "student_name": "唐予安",
+      "challenge_id": "C4",
+      "timestamp": "2026-11-10T20:57:00+08:00",
+      "files": [
+        {
+          "name": "唐予安_C4_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/唐予安/唐予安_C4_产出.md"
+        },
+        {
+          "name": "唐予安_C4_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/唐予安/唐予安_C4_拿来说明.md"
+        },
+        {
+          "name": "唐予安_C4_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/唐予安/唐予安_C4_AI日志.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00356",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S05_C4_202611111840",
+      "student_id": "S05",
+      "student_name": "刘子涵",
+      "challenge_id": "C4",
+      "timestamp": "2026-11-11T18:40:00+08:00",
+      "files": [
+        {
+          "name": "刘子涵_C4_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/刘子涵/刘子涵_C4_产出.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "incomplete",
+      "source_msg_id": "m00365",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "产出"
+      ],
+      "missing_kinds": [
+        "AI日志",
+        "拿来说明"
+      ],
+      "complete": false
+    },
+    {
+      "submission_id": "sub_S10_C4_202611121428",
+      "student_id": "S10",
+      "student_name": "郑博文",
+      "challenge_id": "C4",
+      "timestamp": "2026-11-12T14:28:00+08:00",
+      "files": [
+        {
+          "name": "郑博文_C4_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/郑博文/郑博文_C4_拿来说明.md"
+        },
+        {
+          "name": "郑博文_C4_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/郑博文/郑博文_C4_AI日志.md"
+        },
+        {
+          "name": "郑博文_C4_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/郑博文/郑博文_C4_产出.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00374",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S13_C4_202611121943",
+      "student_id": "S13",
+      "student_name": "林暮雪",
+      "challenge_id": "C4",
+      "timestamp": "2026-11-12T19:43:00+08:00",
+      "files": [
+        {
+          "name": "林暮雪_C4_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/林暮雪/林暮雪_C4_产出.md"
+        },
+        {
+          "name": "林暮雪_C4_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/林暮雪/林暮雪_C4_AI日志.md"
+        },
+        {
+          "name": "林暮雪_C4_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/林暮雪/林暮雪_C4_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00382",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S01_C4_202611122030",
+      "student_id": "S01",
+      "student_name": "李瑞翔",
+      "challenge_id": "C4",
+      "timestamp": "2026-11-12T20:30:00+08:00",
+      "files": [
+        {
+          "name": "李瑞翔_C4_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/李瑞翔/李瑞翔_C4_产出.md"
+        },
+        {
+          "name": "李瑞翔_C4_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/李瑞翔/李瑞翔_C4_拿来说明.md"
+        },
+        {
+          "name": "李瑞翔_C4_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/李瑞翔/李瑞翔_C4_AI日志.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00387",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S06_C4_202611122231",
+      "student_id": "S06",
+      "student_name": "赵晨曦",
+      "challenge_id": "C4",
+      "timestamp": "2026-11-12T22:31:00+08:00",
+      "files": [
+        {
+          "name": "赵晨曦_C4_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/赵晨曦/赵晨曦_C4_AI日志.md"
+        },
+        {
+          "name": "赵晨曦_C4_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/赵晨曦/赵晨曦_C4_产出.md"
+        },
+        {
+          "name": "赵晨曦_C4_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/赵晨曦/赵晨曦_C4_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00394",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S12_C4_202611122339",
+      "student_id": "S12",
+      "student_name": "陈嘉禾",
+      "challenge_id": "C4",
+      "timestamp": "2026-11-12T23:39:00+08:00",
+      "files": [
+        {
+          "name": "陈嘉禾_C4_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/陈嘉禾/陈嘉禾_C4_产出.md"
+        },
+        {
+          "name": "陈嘉禾_C4_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈嘉禾/陈嘉禾_C4_AI日志.md"
+        },
+        {
+          "name": "陈嘉禾_C4_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈嘉禾/陈嘉禾_C4_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00400",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S02_C4_202611131728",
+      "student_id": "S02",
+      "student_name": "张雨桐",
+      "challenge_id": "C4",
+      "timestamp": "2026-11-13T17:28:00+08:00",
+      "files": [
+        {
+          "name": "张雨桐_C4_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/张雨桐/张雨桐_C4_拿来说明.md"
+        },
+        {
+          "name": "张雨桐_C4_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/张雨桐/张雨桐_C4_产出.md"
+        },
+        {
+          "name": "张雨桐_C4_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/张雨桐/张雨桐_C4_AI日志.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00409",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S09_C4_202611132152",
+      "student_id": "S09",
+      "student_name": "吴梓萱",
+      "challenge_id": "C4",
+      "timestamp": "2026-11-13T21:52:00+08:00",
+      "files": [
+        {
+          "name": "吴梓萱_C4_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/吴梓萱/吴梓萱_C4_拿来说明.md"
+        },
+        {
+          "name": "吴梓萱_C4_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/吴梓萱/吴梓萱_C4_产出.md"
+        },
+        {
+          "name": "吴梓萱_C4_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/吴梓萱/吴梓萱_C4_AI日志.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00414",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S16_C4_202611141535",
+      "student_id": "S16",
+      "student_name": "罗清和",
+      "challenge_id": "C4",
+      "timestamp": "2026-11-14T15:35:00+08:00",
+      "files": [
+        {
+          "name": "罗清和_C4_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/罗清和/罗清和_C4_产出.md"
+        },
+        {
+          "name": "罗清和_C4_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/罗清和/罗清和_C4_AI日志.md"
+        },
+        {
+          "name": "罗清和_C4_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/罗清和/罗清和_C4_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00421",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S04_C4_202611151702",
+      "student_id": "S04",
+      "student_name": "陈思远",
+      "challenge_id": "C4",
+      "timestamp": "2026-11-15T17:02:00+08:00",
+      "files": [
+        {
+          "name": "陈思远_C4_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈思远/陈思远_C4_拿来说明.md"
+        },
+        {
+          "name": "陈思远_C4_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈思远/陈思远_C4_AI日志.md"
+        },
+        {
+          "name": "陈思远_C4_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/陈思远/陈思远_C4_产出.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00428",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S11_C4_202611151753",
+      "student_id": "S11",
+      "student_name": "冯乐言",
+      "challenge_id": "C4",
+      "timestamp": "2026-11-15T17:53:00+08:00",
+      "files": [
+        {
+          "name": "冯乐言_C4_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/冯乐言/冯乐言_C4_产出.md"
+        },
+        {
+          "name": "冯乐言_C4_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/冯乐言/冯乐言_C4_AI日志.md"
+        },
+        {
+          "name": "冯乐言_C4_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/冯乐言/冯乐言_C4_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00432",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S03_C4_202611151910",
+      "student_id": "S03",
+      "student_name": "王浩然",
+      "challenge_id": "C4",
+      "timestamp": "2026-11-15T19:10:00+08:00",
+      "files": [
+        {
+          "name": "王浩然_C4_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/王浩然/王浩然_C4_AI日志.md"
+        },
+        {
+          "name": "王浩然_C4_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/王浩然/王浩然_C4_产出.md"
+        },
+        {
+          "name": "王浩然_C4_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/王浩然/王浩然_C4_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00435",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S08_C4_202611152241",
+      "student_id": "S08",
+      "student_name": "周牧之",
+      "challenge_id": "C4",
+      "timestamp": "2026-11-15T22:41:00+08:00",
+      "files": [
+        {
+          "name": "周牧之_C4_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/周牧之/周牧之_C4_产出.md"
+        },
+        {
+          "name": "周牧之_C4_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/周牧之/周牧之_C4_AI日志.md"
+        },
+        {
+          "name": "周牧之_C4_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/周牧之/周牧之_C4_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00439",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S13_C5_202611171902",
+      "student_id": "S13",
+      "student_name": "林暮雪",
+      "challenge_id": "C5",
+      "timestamp": "2026-11-17T19:02:00+08:00",
+      "files": [
+        {
+          "name": "林暮雪_C5_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/林暮雪/林暮雪_C5_产出.md"
+        },
+        {
+          "name": "林暮雪_C5_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/林暮雪/林暮雪_C5_AI日志.md"
+        },
+        {
+          "name": "林暮雪_C5_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/林暮雪/林暮雪_C5_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00458",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S02_C5_202611172336",
+      "student_id": "S02",
+      "student_name": "张雨桐",
+      "challenge_id": "C5",
+      "timestamp": "2026-11-17T23:36:00+08:00",
+      "files": [
+        {
+          "name": "张雨桐_C5_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/张雨桐/张雨桐_C5_AI日志.md"
+        },
+        {
+          "name": "张雨桐_C5_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/张雨桐/张雨桐_C5_拿来说明.md"
+        },
+        {
+          "name": "张雨桐_C5_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/张雨桐/张雨桐_C5_产出.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00467",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S16_C5_202611181727",
+      "student_id": "S16",
+      "student_name": "罗清和",
+      "challenge_id": "C5",
+      "timestamp": "2026-11-18T17:27:00+08:00",
+      "files": [
+        {
+          "name": "罗清和_C5_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/罗清和/罗清和_C5_产出.md"
+        },
+        {
+          "name": "罗清和_C5_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/罗清和/罗清和_C5_AI日志.md"
+        },
+        {
+          "name": "罗清和_C5_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/罗清和/罗清和_C5_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00477",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S01_C5_202611181810",
+      "student_id": "S01",
+      "student_name": "李瑞翔",
+      "challenge_id": "C5",
+      "timestamp": "2026-11-18T18:10:00+08:00",
+      "files": [
+        {
+          "name": "李瑞翔_C5_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/李瑞翔/李瑞翔_C5_拿来说明.md"
+        },
+        {
+          "name": "李瑞翔_C5_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/李瑞翔/李瑞翔_C5_产出.md"
+        },
+        {
+          "name": "李瑞翔_C5_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/李瑞翔/李瑞翔_C5_AI日志.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00481",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S11_C5_202611182225",
+      "student_id": "S11",
+      "student_name": "冯乐言",
+      "challenge_id": "C5",
+      "timestamp": "2026-11-18T22:25:00+08:00",
+      "files": [
+        {
+          "name": "冯乐言_C5_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/冯乐言/冯乐言_C5_拿来说明.md"
+        },
+        {
+          "name": "冯乐言_C5_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/冯乐言/冯乐言_C5_产出.md"
+        },
+        {
+          "name": "冯乐言_C5_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/冯乐言/冯乐言_C5_AI日志.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00489",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S12_C5_202611191441",
+      "student_id": "S12",
+      "student_name": "陈嘉禾",
+      "challenge_id": "C5",
+      "timestamp": "2026-11-19T14:41:00+08:00",
+      "files": [
+        {
+          "name": "陈嘉禾_C5_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈嘉禾/陈嘉禾_C5_拿来说明.md"
+        },
+        {
+          "name": "陈嘉禾_C5_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/陈嘉禾/陈嘉禾_C5_产出.md"
+        },
+        {
+          "name": "陈嘉禾_C5_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈嘉禾/陈嘉禾_C5_AI日志.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00498",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S05_C5_202611191642",
+      "student_id": "S05",
+      "student_name": "刘子涵",
+      "challenge_id": "C5",
+      "timestamp": "2026-11-19T16:42:00+08:00",
+      "files": [
+        {
+          "name": "刘子涵_C5_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/刘子涵/刘子涵_C5_产出.md"
+        },
+        {
+          "name": "刘子涵_C5_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/刘子涵/刘子涵_C5_AI日志.md"
+        },
+        {
+          "name": "刘子涵_C5_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/刘子涵/刘子涵_C5_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00506",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S08_C5_202611191826",
+      "student_id": "S08",
+      "student_name": "周牧之",
+      "challenge_id": "C5",
+      "timestamp": "2026-11-19T18:26:00+08:00",
+      "files": [
+        {
+          "name": "周牧之_C5_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/周牧之/周牧之_C5_产出.md"
+        },
+        {
+          "name": "周牧之_C5_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/周牧之/周牧之_C5_拿来说明.md"
+        },
+        {
+          "name": "周牧之_C5_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/周牧之/周牧之_C5_AI日志.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00511",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S10_C5_202611192130",
+      "student_id": "S10",
+      "student_name": "郑博文",
+      "challenge_id": "C5",
+      "timestamp": "2026-11-19T21:30:00+08:00",
+      "files": [
+        {
+          "name": "郑博文_C5_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/郑博文/郑博文_C5_产出.md"
+        },
+        {
+          "name": "郑博文_C5_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/郑博文/郑博文_C5_拿来说明.md"
+        },
+        {
+          "name": "郑博文_C5_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/郑博文/郑博文_C5_AI日志.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00514",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S18_C5_202611201432",
+      "student_id": "S18",
+      "student_name": "唐予安",
+      "challenge_id": "C5",
+      "timestamp": "2026-11-20T14:32:00+08:00",
+      "files": [
+        {
+          "name": "唐予安_C5_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/唐予安/唐予安_C5_AI日志.md"
+        },
+        {
+          "name": "唐予安_C5_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/唐予安/唐予安_C5_拿来说明.md"
+        },
+        {
+          "name": "唐予安_C5_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/唐予安/唐予安_C5_产出.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00521",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S06_C5_202611202201",
+      "student_id": "S06",
+      "student_name": "赵晨曦",
+      "challenge_id": "C5",
+      "timestamp": "2026-11-20T22:01:00+08:00",
+      "files": [
+        {
+          "name": "赵晨曦_C5_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/赵晨曦/赵晨曦_C5_拿来说明.md"
+        },
+        {
+          "name": "赵晨曦_C5_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/赵晨曦/赵晨曦_C5_产出.md"
+        },
+        {
+          "name": "赵晨曦_C5_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/赵晨曦/赵晨曦_C5_AI日志.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00529",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S14_C5_202611211718",
+      "student_id": "S14",
+      "student_name": "何书宁",
+      "challenge_id": "C5",
+      "timestamp": "2026-11-21T17:18:00+08:00",
+      "files": [
+        {
+          "name": "何书宁_C5_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/何书宁/何书宁_C5_产出.md"
+        },
+        {
+          "name": "何书宁_C5_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/何书宁/何书宁_C5_AI日志.md"
+        },
+        {
+          "name": "何书宁_C5_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/何书宁/何书宁_C5_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00537",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S03_C5_202611211923",
+      "student_id": "S03",
+      "student_name": "王浩然",
+      "challenge_id": "C5",
+      "timestamp": "2026-11-21T19:23:00+08:00",
+      "files": [
+        {
+          "name": "王浩然_C5_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/王浩然/王浩然_C5_AI日志.md"
+        },
+        {
+          "name": "王浩然_C5_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/王浩然/王浩然_C5_拿来说明.md"
+        },
+        {
+          "name": "王浩然_C5_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/王浩然/王浩然_C5_产出.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00542",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S09_C5_202611212130",
+      "student_id": "S09",
+      "student_name": "吴梓萱",
+      "challenge_id": "C5",
+      "timestamp": "2026-11-21T21:30:00+08:00",
+      "files": [
+        {
+          "name": "吴梓萱_C5_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/吴梓萱/吴梓萱_C5_AI日志.md"
+        },
+        {
+          "name": "吴梓萱_C5_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/吴梓萱/吴梓萱_C5_产出.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "incomplete",
+      "source_msg_id": "m00548",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [
+        "拿来说明"
+      ],
+      "complete": false
+    },
+    {
+      "submission_id": "sub_S07_C5_202611221511",
+      "student_id": "S07",
+      "student_name": "孙嘉怡",
+      "challenge_id": "C5",
+      "timestamp": "2026-11-22T15:11:00+08:00",
+      "files": [
+        {
+          "name": "孙嘉怡_C5_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/孙嘉怡/孙嘉怡_C5_AI日志.md"
+        },
+        {
+          "name": "孙嘉怡_C5_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/孙嘉怡/孙嘉怡_C5_拿来说明.md"
+        },
+        {
+          "name": "孙嘉怡_C5_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/孙嘉怡/孙嘉怡_C5_产出.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00552",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S04_C5_202611221708",
+      "student_id": "S04",
+      "student_name": "陈思远",
+      "challenge_id": "C5",
+      "timestamp": "2026-11-22T17:08:00+08:00",
+      "files": [
+        {
+          "name": "陈思远_C5_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/陈思远/陈思远_C5_产出.md"
+        },
+        {
+          "name": "陈思远_C5_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈思远/陈思远_C5_AI日志.md"
+        },
+        {
+          "name": "陈思远_C5_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈思远/陈思远_C5_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Silver",
+      "status": "received",
+      "source_msg_id": "m00556",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S07_C6_202611241417",
+      "student_id": "S07",
+      "student_name": "孙嘉怡",
+      "challenge_id": "C6",
+      "timestamp": "2026-11-24T14:17:00+08:00",
+      "files": [
+        {
+          "name": "孙嘉怡_C6_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/孙嘉怡/孙嘉怡_C6_拿来说明.md"
+        },
+        {
+          "name": "孙嘉怡_C6_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/孙嘉怡/孙嘉怡_C6_产出.md"
+        },
+        {
+          "name": "孙嘉怡_C6_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/孙嘉怡/孙嘉怡_C6_AI日志.md"
+        }
+      ],
+      "level_claimed": "Gold",
+      "status": "received",
+      "source_msg_id": "m00573",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S06_C6_202611241851",
+      "student_id": "S06",
+      "student_name": "赵晨曦",
+      "challenge_id": "C6",
+      "timestamp": "2026-11-24T18:51:00+08:00",
+      "files": [
+        {
+          "name": "赵晨曦_C6_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/赵晨曦/赵晨曦_C6_产出.md"
+        },
+        {
+          "name": "赵晨曦_C6_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/赵晨曦/赵晨曦_C6_AI日志.md"
+        },
+        {
+          "name": "赵晨曦_C6_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/赵晨曦/赵晨曦_C6_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Gold",
+      "status": "received",
+      "source_msg_id": "m00581",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S10_C6_202611251712",
+      "student_id": "S10",
+      "student_name": "郑博文",
+      "challenge_id": "C6",
+      "timestamp": "2026-11-25T17:12:00+08:00",
+      "files": [
+        {
+          "name": "郑博文_C6_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/郑博文/郑博文_C6_AI日志.md"
+        },
+        {
+          "name": "郑博文_C6_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/郑博文/郑博文_C6_产出.md"
+        },
+        {
+          "name": "郑博文_C6_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/郑博文/郑博文_C6_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Gold",
+      "status": "received",
+      "source_msg_id": "m00593",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S02_C6_202611251938",
+      "student_id": "S02",
+      "student_name": "张雨桐",
+      "challenge_id": "C6",
+      "timestamp": "2026-11-25T19:38:00+08:00",
+      "files": [
+        {
+          "name": "张雨桐_C6_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/张雨桐/张雨桐_C6_AI日志.md"
+        },
+        {
+          "name": "张雨桐_C6_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/张雨桐/张雨桐_C6_产出.md"
+        },
+        {
+          "name": "张雨桐_C6_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/张雨桐/张雨桐_C6_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Gold",
+      "status": "received",
+      "source_msg_id": "m00597",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S01_C6_202611261408",
+      "student_id": "S01",
+      "student_name": "李瑞翔",
+      "challenge_id": "C6",
+      "timestamp": "2026-11-26T14:08:00+08:00",
+      "files": [
+        {
+          "name": "李瑞翔_C6_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/李瑞翔/李瑞翔_C6_拿来说明.md"
+        },
+        {
+          "name": "李瑞翔_C6_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/李瑞翔/李瑞翔_C6_AI日志.md"
+        },
+        {
+          "name": "李瑞翔_C6_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/李瑞翔/李瑞翔_C6_产出.md"
+        }
+      ],
+      "level_claimed": "Gold",
+      "status": "received",
+      "source_msg_id": "m00609",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S08_C6_202611261616",
+      "student_id": "S08",
+      "student_name": "周牧之",
+      "challenge_id": "C6",
+      "timestamp": "2026-11-26T16:16:00+08:00",
+      "files": [
+        {
+          "name": "周牧之_C6_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/周牧之/周牧之_C6_产出.md"
+        },
+        {
+          "name": "周牧之_C6_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/周牧之/周牧之_C6_拿来说明.md"
+        },
+        {
+          "name": "周牧之_C6_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/周牧之/周牧之_C6_AI日志.md"
+        }
+      ],
+      "level_claimed": "Gold",
+      "status": "received",
+      "source_msg_id": "m00616",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S05_C6_202611271921",
+      "student_id": "S05",
+      "student_name": "刘子涵",
+      "challenge_id": "C6",
+      "timestamp": "2026-11-27T19:21:00+08:00",
+      "files": [
+        {
+          "name": "刘子涵_C6_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/刘子涵/刘子涵_C6_产出.md"
+        },
+        {
+          "name": "刘子涵_C6_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/刘子涵/刘子涵_C6_AI日志.md"
+        },
+        {
+          "name": "刘子涵_C6_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/刘子涵/刘子涵_C6_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Gold",
+      "status": "received",
+      "source_msg_id": "m00629",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S03_C6_202611271929",
+      "student_id": "S03",
+      "student_name": "王浩然",
+      "challenge_id": "C6",
+      "timestamp": "2026-11-27T19:29:00+08:00",
+      "files": [
+        {
+          "name": "王浩然_C6_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/王浩然/王浩然_C6_产出.md"
+        },
+        {
+          "name": "王浩然_C6_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/王浩然/王浩然_C6_拿来说明.md"
+        },
+        {
+          "name": "王浩然_C6_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/王浩然/王浩然_C6_AI日志.md"
+        }
+      ],
+      "level_claimed": "Gold",
+      "status": "received",
+      "source_msg_id": "m00630",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S04_C6_202611281451",
+      "student_id": "S04",
+      "student_name": "陈思远",
+      "challenge_id": "C6",
+      "timestamp": "2026-11-28T14:51:00+08:00",
+      "files": [
+        {
+          "name": "陈思远_C6_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/陈思远/陈思远_C6_产出.md"
+        },
+        {
+          "name": "陈思远_C6_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈思远/陈思远_C6_AI日志.md"
+        },
+        {
+          "name": "陈思远_C6_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈思远/陈思远_C6_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Gold",
+      "status": "received",
+      "source_msg_id": "m00642",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S13_C6_202611282006",
+      "student_id": "S13",
+      "student_name": "林暮雪",
+      "challenge_id": "C6",
+      "timestamp": "2026-11-28T20:06:00+08:00",
+      "files": [
+        {
+          "name": "林暮雪_C6_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/林暮雪/林暮雪_C6_产出.md"
+        },
+        {
+          "name": "林暮雪_C6_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/林暮雪/林暮雪_C6_AI日志.md"
+        }
+      ],
+      "level_claimed": "Gold",
+      "status": "incomplete",
+      "source_msg_id": "m00649",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出"
+      ],
+      "missing_kinds": [
+        "拿来说明"
+      ],
+      "complete": false
+    },
+    {
+      "submission_id": "sub_S11_C6_202611291958",
+      "student_id": "S11",
+      "student_name": "冯乐言",
+      "challenge_id": "C6",
+      "timestamp": "2026-11-29T19:58:00+08:00",
+      "files": [
+        {
+          "name": "冯乐言_C6_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/冯乐言/冯乐言_C6_产出.md"
+        }
+      ],
+      "level_claimed": "Gold",
+      "status": "incomplete",
+      "source_msg_id": "m00655",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "产出"
+      ],
+      "missing_kinds": [
+        "AI日志",
+        "拿来说明"
+      ],
+      "complete": false
+    },
+    {
+      "submission_id": "sub_S12_C6_202611292233",
+      "student_id": "S12",
+      "student_name": "陈嘉禾",
+      "challenge_id": "C6",
+      "timestamp": "2026-11-29T22:33:00+08:00",
+      "files": [
+        {
+          "name": "陈嘉禾_C6_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/陈嘉禾/陈嘉禾_C6_产出.md"
+        },
+        {
+          "name": "陈嘉禾_C6_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈嘉禾/陈嘉禾_C6_AI日志.md"
+        },
+        {
+          "name": "陈嘉禾_C6_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/陈嘉禾/陈嘉禾_C6_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Gold",
+      "status": "received",
+      "source_msg_id": "m00656",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S09_C6_202611292241",
+      "student_id": "S09",
+      "student_name": "吴梓萱",
+      "challenge_id": "C6",
+      "timestamp": "2026-11-29T22:41:00+08:00",
+      "files": [
+        {
+          "name": "吴梓萱_C6_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/吴梓萱/吴梓萱_C6_AI日志.md"
+        },
+        {
+          "name": "吴梓萱_C6_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/吴梓萱/吴梓萱_C6_拿来说明.md"
+        },
+        {
+          "name": "吴梓萱_C6_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/吴梓萱/吴梓萱_C6_产出.md"
+        }
+      ],
+      "level_claimed": "Gold",
+      "status": "received",
+      "source_msg_id": "m00657",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S08_C7_202612011813",
+      "student_id": "S08",
+      "student_name": "周牧之",
+      "challenge_id": "C7",
+      "timestamp": "2026-12-01T18:13:00+08:00",
+      "files": [
+        {
+          "name": "周牧之_C7_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/周牧之/周牧之_C7_AI日志.md"
+        },
+        {
+          "name": "周牧之_C7_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/周牧之/周牧之_C7_产出.md"
+        },
+        {
+          "name": "周牧之_C7_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/周牧之/周牧之_C7_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Gold",
+      "status": "received",
+      "source_msg_id": "m00680",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S02_C7_202612012214",
+      "student_id": "S02",
+      "student_name": "张雨桐",
+      "challenge_id": "C7",
+      "timestamp": "2026-12-01T22:14:00+08:00",
+      "files": [
+        {
+          "name": "张雨桐_C7_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/张雨桐/张雨桐_C7_产出.md"
+        },
+        {
+          "name": "张雨桐_C7_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/张雨桐/张雨桐_C7_AI日志.md"
+        },
+        {
+          "name": "张雨桐_C7_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/张雨桐/张雨桐_C7_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Gold",
+      "status": "received",
+      "source_msg_id": "m00687",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S05_C7_202612012216",
+      "student_id": "S05",
+      "student_name": "刘子涵",
+      "challenge_id": "C7",
+      "timestamp": "2026-12-01T22:16:00+08:00",
+      "files": [
+        {
+          "name": "刘子涵_C7_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/刘子涵/刘子涵_C7_产出.md"
+        },
+        {
+          "name": "刘子涵_C7_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/刘子涵/刘子涵_C7_AI日志.md"
+        },
+        {
+          "name": "刘子涵_C7_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/刘子涵/刘子涵_C7_拿来说明.md"
+        }
+      ],
+      "level_claimed": "Gold",
+      "status": "received",
+      "source_msg_id": "m00688",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    },
+    {
+      "submission_id": "sub_S03_C7_202612012236",
+      "student_id": "S03",
+      "student_name": "王浩然",
+      "challenge_id": "C7",
+      "timestamp": "2026-12-01T22:36:00+08:00",
+      "files": [
+        {
+          "name": "王浩然_C7_拿来说明.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/王浩然/王浩然_C7_拿来说明.md"
+        },
+        {
+          "name": "王浩然_C7_产出.md",
+          "type": "file",
+          "size": 60,
+          "path": "群文件/王浩然/王浩然_C7_产出.md"
+        },
+        {
+          "name": "王浩然_C7_AI日志.md",
+          "type": "file",
+          "size": 84,
+          "path": "群文件/王浩然/王浩然_C7_AI日志.md"
+        }
+      ],
+      "level_claimed": "Gold",
+      "status": "received",
+      "source_msg_id": "m00693",
+      "required_kinds": [
+        "产出",
+        "AI日志",
+        "拿来说明"
+      ],
+      "present_kinds": [
+        "AI日志",
+        "产出",
+        "拿来说明"
+      ],
+      "missing_kinds": [],
+      "complete": true
+    }
+  ]
+}

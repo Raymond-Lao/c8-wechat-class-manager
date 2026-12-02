@@ -1,0 +1,33 @@
+{
+  "name": "qa-sink",
+  "version": "0.3.0",
+  "description": "从群消息抽取问答对（谁问、谁答、等了多久、质量如何），按主题聚合成可检索的课程 FAQ。当需要把群里散落的问题沉淀成知识时使用。",
+  "module": "wcm.qa",
+  "entrypoints": {
+    "cli": ["qa"],
+    "python": "wcm.qa.QAExtractor.extract"
+  },
+  "contracts": {
+    "input": "Message[]（已分类，含 reply_to）",
+    "output": "QAPair[]（question/answer/answerer/quality_score/topic_tags/latency_minutes）",
+    "requires_human_review": true
+  },
+  "triggers": ["常见问题", "FAQ", "问答沉淀", "谁回答了谁", "把问题整理出来"],
+  "capabilities": [
+    "三信号配对：线程回复 0.40 + 时间邻近 0.25 + 内容像回答 0.35",
+    "主题重叠惩罚：overlap < 0.10 扣分，拦截答非所问",
+    "质量分：配对强度 + 响应速度 + 回答长度 + 链接/代码 + 线程回复",
+    "主题标签：领域词表 + 挑战名"
+  ],
+  "boundaries": [
+    "不生成答案：只抽取群里已有的回答",
+    "低分对直接丢弃：错误的 FAQ 比没有 FAQ 更糟",
+    "不判断回答是否正确，只判断是否相关且有信息量"
+  ],
+  "requires": {
+    "python": ">=3.10",
+    "packages": [],
+    "env": []
+  },
+  "side_effects": ["--output 指定的问答 JSON"]
+}

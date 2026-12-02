@@ -1,0 +1,33 @@
+{
+  "name": "class-report",
+  "version": "0.3.0",
+  "description": "自动生成可直接发群的班级周报/月报（KPI、完成率、活跃 Top5、最佳 Q&A、风险提醒、下周建议）与本地看板，并可导出单文件离线快照。",
+  "module": "wcm.report",
+  "entrypoints": {
+    "cli": ["report", "dashboard"],
+    "python": "wcm.report.ReportEngine.build"
+  },
+  "contracts": {
+    "input": "Message[] + Submission[] + QAPair[] + Alert[] + 时间窗口 days",
+    "output": "Markdown 报告 + JSON 快照；或 dashboard HTTP 服务 / 单文件 HTML",
+    "requires_human_review": false
+  },
+  "triggers": ["班级周报", "这周班级状态", "生成报告", "月报", "看板"],
+  "capabilities": [
+    "6 节 Markdown：概览 / 完成率 / 活跃 Top5 / 最佳 Q&A / 风险 / 下周建议",
+    "教师与助教不计入活跃榜；未开始挑战标 ⏳ 不算落后",
+    "每条建议指向具体挑战或具体人，避免泛泛而谈",
+    "看板 6 维度 + --snapshot 单文件离线导出"
+  ],
+  "boundaries": [
+    "不替你发群：输出文本，发送是人的动作",
+    "不做成绩评定与排名评价",
+    "报告数字必须与查询接口一致（同一 Context）"
+  ],
+  "requires": {
+    "python": ">=3.10",
+    "packages": [],
+    "env": []
+  },
+  "side_effects": ["data/out/report_*.md", "data/out/*.json", "--snapshot 指定的 HTML"]
+}

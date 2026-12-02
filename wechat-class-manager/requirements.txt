@@ -1,0 +1,11 @@
+# This project intentionally has zero runtime dependencies.
+#
+# Everything (HTTP server, SQLite graph, YAML subset parser, JSONL I/O) is built on
+# the Python 3.10+ standard library so a teacher's laptop needs no install step and
+# no network access.
+#
+# Optional, not required:
+#   - an OpenAI-compatible LLM endpoint for the classifier fallback
+#     (set WCM_LLM_BASE_URL / WCM_LLM_API_KEY / WCM_LLM_MODEL)
+#
+# Test tooling: python -m unittest (stdlib). No pytest needed.

@@ -1,0 +1,677 @@
+[
+  {
+    "alert_id": "overdue:S02:C2",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学B / C2",
+    "message": "C2 已逾期 30 天，同学B 仍无完整提交",
+    "evidence": {
+      "challenge": "C2",
+      "student": "同学B",
+      "due": "2026-11-01",
+      "overdue_days": 30.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S05:C4",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学E / C4",
+    "message": "C4 已逾期 16 天，同学E 仍无完整提交",
+    "evidence": {
+      "challenge": "C4",
+      "student": "同学E",
+      "due": "2026-11-15",
+      "overdue_days": 16.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S06:C3",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学F / C3",
+    "message": "C3 已逾期 23 天，同学F 仍无完整提交",
+    "evidence": {
+      "challenge": "C3",
+      "student": "同学F",
+      "due": "2026-11-08",
+      "overdue_days": 23.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S07:C2",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学G / C2",
+    "message": "C2 已逾期 30 天，同学G 仍无完整提交",
+    "evidence": {
+      "challenge": "C2",
+      "student": "同学G",
+      "due": "2026-11-01",
+      "overdue_days": 30.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S07:C4",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学G / C4",
+    "message": "C4 已逾期 16 天，同学G 仍无完整提交",
+    "evidence": {
+      "challenge": "C4",
+      "student": "同学G",
+      "due": "2026-11-15",
+      "overdue_days": 16.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S09:C5",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学I / C5",
+    "message": "C5 已逾期 9 天，同学I 仍无完整提交",
+    "evidence": {
+      "challenge": "C5",
+      "student": "同学I",
+      "due": "2026-11-22",
+      "overdue_days": 9.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S11:C6",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学K / C6",
+    "message": "C6 已逾期 2 天，同学K 仍无完整提交",
+    "evidence": {
+      "challenge": "C6",
+      "student": "同学K",
+      "due": "2026-11-29",
+      "overdue_days": 2.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S13:C6",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学M / C6",
+    "message": "C6 已逾期 2 天，同学M 仍无完整提交",
+    "evidence": {
+      "challenge": "C6",
+      "student": "同学M",
+      "due": "2026-11-29",
+      "overdue_days": 2.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S14:C4",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学N / C4",
+    "message": "C4 已逾期 16 天，同学N 仍无完整提交",
+    "evidence": {
+      "challenge": "C4",
+      "student": "同学N",
+      "due": "2026-11-15",
+      "overdue_days": 16.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S14:C6",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学N / C6",
+    "message": "C6 已逾期 2 天，同学N 仍无完整提交",
+    "evidence": {
+      "challenge": "C6",
+      "student": "同学N",
+      "due": "2026-11-29",
+      "overdue_days": 2.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S15:C2",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学O / C2",
+    "message": "C2 已逾期 30 天，同学O 仍无完整提交",
+    "evidence": {
+      "challenge": "C2",
+      "student": "同学O",
+      "due": "2026-11-01",
+      "overdue_days": 30.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S15:C3",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学O / C3",
+    "message": "C3 已逾期 23 天，同学O 仍无完整提交",
+    "evidence": {
+      "challenge": "C3",
+      "student": "同学O",
+      "due": "2026-11-08",
+      "overdue_days": 23.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S15:C4",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学O / C4",
+    "message": "C4 已逾期 16 天，同学O 仍无完整提交",
+    "evidence": {
+      "challenge": "C4",
+      "student": "同学O",
+      "due": "2026-11-15",
+      "overdue_days": 16.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S15:C5",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学O / C5",
+    "message": "C5 已逾期 9 天，同学O 仍无完整提交",
+    "evidence": {
+      "challenge": "C5",
+      "student": "同学O",
+      "due": "2026-11-22",
+      "overdue_days": 9.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S15:C6",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学O / C6",
+    "message": "C6 已逾期 2 天，同学O 仍无完整提交",
+    "evidence": {
+      "challenge": "C6",
+      "student": "同学O",
+      "due": "2026-11-29",
+      "overdue_days": 2.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S16:C6",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学P / C6",
+    "message": "C6 已逾期 2 天，同学P 仍无完整提交",
+    "evidence": {
+      "challenge": "C6",
+      "student": "同学P",
+      "due": "2026-11-29",
+      "overdue_days": 2.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S17:C2",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学Q / C2",
+    "message": "C2 已逾期 30 天，同学Q 仍无完整提交",
+    "evidence": {
+      "challenge": "C2",
+      "student": "同学Q",
+      "due": "2026-11-01",
+      "overdue_days": 30.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S17:C4",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学Q / C4",
+    "message": "C4 已逾期 16 天，同学Q 仍无完整提交",
+    "evidence": {
+      "challenge": "C4",
+      "student": "同学Q",
+      "due": "2026-11-15",
+      "overdue_days": 16.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S17:C5",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学Q / C5",
+    "message": "C5 已逾期 9 天，同学Q 仍无完整提交",
+    "evidence": {
+      "challenge": "C5",
+      "student": "同学Q",
+      "due": "2026-11-22",
+      "overdue_days": 9.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S17:C6",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学Q / C6",
+    "message": "C6 已逾期 2 天，同学Q 仍无完整提交",
+    "evidence": {
+      "challenge": "C6",
+      "student": "同学Q",
+      "due": "2026-11-29",
+      "overdue_days": 2.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S18:C6",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学R / C6",
+    "message": "C6 已逾期 2 天，同学R 仍无完整提交",
+    "evidence": {
+      "challenge": "C6",
+      "student": "同学R",
+      "due": "2026-11-29",
+      "overdue_days": 2.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S19:C2",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学S / C2",
+    "message": "C2 已逾期 30 天，同学S 仍无完整提交",
+    "evidence": {
+      "challenge": "C2",
+      "student": "同学S",
+      "due": "2026-11-01",
+      "overdue_days": 30.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S19:C4",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学S / C4",
+    "message": "C4 已逾期 16 天，同学S 仍无完整提交",
+    "evidence": {
+      "challenge": "C4",
+      "student": "同学S",
+      "due": "2026-11-15",
+      "overdue_days": 16.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S19:C5",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学S / C5",
+    "message": "C5 已逾期 9 天，同学S 仍无完整提交",
+    "evidence": {
+      "challenge": "C5",
+      "student": "同学S",
+      "due": "2026-11-22",
+      "overdue_days": 9.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S19:C6",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学S / C6",
+    "message": "C6 已逾期 2 天，同学S 仍无完整提交",
+    "evidence": {
+      "challenge": "C6",
+      "student": "同学S",
+      "due": "2026-11-29",
+      "overdue_days": 2.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S20:C2",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学T / C2",
+    "message": "C2 已逾期 30 天，同学T 仍无完整提交",
+    "evidence": {
+      "challenge": "C2",
+      "student": "同学T",
+      "due": "2026-11-01",
+      "overdue_days": 30.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S20:C3",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学T / C3",
+    "message": "C3 已逾期 23 天，同学T 仍无完整提交",
+    "evidence": {
+      "challenge": "C3",
+      "student": "同学T",
+      "due": "2026-11-08",
+      "overdue_days": 23.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S20:C4",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学T / C4",
+    "message": "C4 已逾期 16 天，同学T 仍无完整提交",
+    "evidence": {
+      "challenge": "C4",
+      "student": "同学T",
+      "due": "2026-11-15",
+      "overdue_days": 16.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S20:C5",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学T / C5",
+    "message": "C5 已逾期 9 天，同学T 仍无完整提交",
+    "evidence": {
+      "challenge": "C5",
+      "student": "同学T",
+      "due": "2026-11-22",
+      "overdue_days": 9.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "overdue:S20:C6",
+    "type": "overdue",
+    "severity": "high",
+    "subject": "同学T / C6",
+    "message": "C6 已逾期 2 天，同学T 仍无完整提交",
+    "evidence": {
+      "challenge": "C6",
+      "student": "同学T",
+      "due": "2026-11-29",
+      "overdue_days": 2.0
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "登记补交，或在周会上说明处理方式"
+  },
+  {
+    "alert_id": "silent_student:S15",
+    "type": "silent_student",
+    "severity": "high",
+    "subject": "同学O",
+    "message": "同学O 已 35 天没有发言",
+    "evidence": {
+      "student": "同学O",
+      "last_spoke": "2026-10-27T12:28:04+08:00",
+      "silent_days": 35,
+      "threshold": 7
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "先私信确认是否遇到困难，避免公开点名"
+  },
+  {
+    "alert_id": "silent_student:S17",
+    "type": "silent_student",
+    "severity": "high",
+    "subject": "同学Q",
+    "message": "同学Q 已 22 天没有发言",
+    "evidence": {
+      "student": "同学Q",
+      "last_spoke": "2026-11-09T10:28:09+08:00",
+      "silent_days": 22,
+      "threshold": 7
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "先私信确认是否遇到困难，避免公开点名"
+  },
+  {
+    "alert_id": "silent_student:S20",
+    "type": "silent_student",
+    "severity": "high",
+    "subject": "同学T",
+    "message": "同学T 从未在群里发言",
+    "evidence": {
+      "student": "同学T",
+      "last_spoke": null,
+      "silent_days": 999,
+      "threshold": 7
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "先私信确认是否遇到困难，避免公开点名"
+  },
+  {
+    "alert_id": "activity_drop:S14",
+    "type": "activity_drop",
+    "severity": "medium",
+    "subject": "同学N",
+    "message": "同学N 本周发言 2 条，仅为前四周均值 6.8 的 30%",
+    "evidence": {
+      "student": "同学N",
+      "this_week": 2,
+      "baseline_weekly": 6.75,
+      "ratio": 0.5
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "按 KSTAR ΔE 的信号，先问「最近卡在哪」而不是催进度"
+  },
+  {
+    "alert_id": "activity_drop:S16",
+    "type": "activity_drop",
+    "severity": "medium",
+    "subject": "同学P",
+    "message": "同学P 本周发言 1 条，仅为前四周均值 7.0 的 14%",
+    "evidence": {
+      "student": "同学P",
+      "this_week": 1,
+      "baseline_weekly": 7.0,
+      "ratio": 0.5
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "按 KSTAR ΔE 的信号，先问「最近卡在哪」而不是催进度"
+  },
+  {
+    "alert_id": "activity_drop:S19",
+    "type": "activity_drop",
+    "severity": "medium",
+    "subject": "同学S",
+    "message": "同学S 本周发言 1 条，仅为前四周均值 3.8 的 27%",
+    "evidence": {
+      "student": "同学S",
+      "this_week": 1,
+      "baseline_weekly": 3.75,
+      "ratio": 0.5
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "按 KSTAR ΔE 的信号，先问「最近卡在哪」而不是催进度"
+  },
+  {
+    "alert_id": "claimed_no_file:S01:C5:m00372",
+    "type": "claimed_no_file",
+    "severity": "medium",
+    "subject": "同学A / C5",
+    "message": "同学A 在群里说已提交 C5，但没有检测到附件",
+    "evidence": {
+      "student": "同学A",
+      "challenge": "C5",
+      "msg_id": "m00372",
+      "text": "我把 C5 发到助教邮箱了"
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "回一句「麻烦重新发一次文件」，通常是把文件发给助教邮箱了"
+  },
+  {
+    "alert_id": "claimed_no_file:S07:C6:m00163",
+    "type": "claimed_no_file",
+    "severity": "medium",
+    "subject": "同学G / C6",
+    "message": "同学G 在群里说已提交 C6，但没有检测到附件",
+    "evidence": {
+      "student": "同学G",
+      "challenge": "C6",
+      "msg_id": "m00163",
+      "text": "我把 C6 发到助教邮箱了"
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "回一句「麻烦重新发一次文件」，通常是把文件发给助教邮箱了"
+  },
+  {
+    "alert_id": "claimed_no_file:S08:C2:m00638",
+    "type": "claimed_no_file",
+    "severity": "medium",
+    "subject": "同学H / C2",
+    "message": "同学H 在群里说已提交 C2，但没有检测到附件",
+    "evidence": {
+      "student": "同学H",
+      "challenge": "C2",
+      "msg_id": "m00638",
+      "text": "我把 C2 发到助教邮箱了"
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "回一句「麻烦重新发一次文件」，通常是把文件发给助教邮箱了"
+  },
+  {
+    "alert_id": "claimed_no_file:S11:C1:m00309",
+    "type": "claimed_no_file",
+    "severity": "medium",
+    "subject": "同学K / C1",
+    "message": "同学K 在群里说已提交 C1，但没有检测到附件",
+    "evidence": {
+      "student": "同学K",
+      "challenge": "C1",
+      "msg_id": "m00309",
+      "text": "我把 C1 发到助教邮箱了"
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "回一句「麻烦重新发一次文件」，通常是把文件发给助教邮箱了"
+  },
+  {
+    "alert_id": "claimed_no_file:S13:C2:m00090",
+    "type": "claimed_no_file",
+    "severity": "medium",
+    "subject": "同学M / C2",
+    "message": "同学M 在群里说已提交 C2，但没有检测到附件",
+    "evidence": {
+      "student": "同学M",
+      "challenge": "C2",
+      "msg_id": "m00090",
+      "text": "我把 C2 发到助教邮箱了"
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "回一句「麻烦重新发一次文件」，通常是把文件发给助教邮箱了"
+  },
+  {
+    "alert_id": "claimed_no_file:S13:C6:m00268",
+    "type": "claimed_no_file",
+    "severity": "medium",
+    "subject": "同学M / C6",
+    "message": "同学M 在群里说已提交 C6，但没有检测到附件",
+    "evidence": {
+      "student": "同学M",
+      "challenge": "C6",
+      "msg_id": "m00268",
+      "text": "我把 C6 发到助教邮箱了"
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "回一句「麻烦重新发一次文件」，通常是把文件发给助教邮箱了"
+  },
+  {
+    "alert_id": "claimed_no_file:S14:C2:m00532",
+    "type": "claimed_no_file",
+    "severity": "medium",
+    "subject": "同学N / C2",
+    "message": "同学N 在群里说已提交 C2，但没有检测到附件",
+    "evidence": {
+      "student": "同学N",
+      "challenge": "C2",
+      "msg_id": "m00532",
+      "text": "我把 C2 发到助教邮箱了"
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "回一句「麻烦重新发一次文件」，通常是把文件发给助教邮箱了"
+  },
+  {
+    "alert_id": "claimed_no_file:S16:C1:m00413",
+    "type": "claimed_no_file",
+    "severity": "medium",
+    "subject": "同学P / C1",
+    "message": "同学P 在群里说已提交 C1，但没有检测到附件",
+    "evidence": {
+      "student": "同学P",
+      "challenge": "C1",
+      "msg_id": "m00413",
+      "text": "我把 C1 发到助教邮箱了"
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "回一句「麻烦重新发一次文件」，通常是把文件发给助教邮箱了"
+  },
+  {
+    "alert_id": "claimed_no_file:S16:C5:m00048",
+    "type": "claimed_no_file",
+    "severity": "medium",
+    "subject": "同学P / C5",
+    "message": "同学P 在群里说已提交 C5，但没有检测到附件",
+    "evidence": {
+      "student": "同学P",
+      "challenge": "C5",
+      "msg_id": "m00048",
+      "text": "我把 C5 发到助教邮箱了"
+    },
+    "created_at": "2026-12-01T23:27:00+08:00",
+    "suggested_action": "回一句「麻烦重新发一次文件」，通常是把文件发给助教邮箱了"
+  }
+]

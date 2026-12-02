@@ -1,0 +1,1 @@
+{"name": "different-name", "version": "1.0", "description": "too short", "module": "wcm.nope", "entrypoints": {"cli": []}, "triggers": [], "capabilities": [], "boundaries": [], "requires": {"python": ">=99.0"}}

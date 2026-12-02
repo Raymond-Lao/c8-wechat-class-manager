@@ -1,0 +1,33 @@
+{
+  "name": "wechat-bridge",
+  "version": "0.3.0",
+  "description": "从本地微信数据（JSONL / chatlog HTTP API / wechat-cli）提取指定群在时间窗口内的消息，归一化为统一 schema。当需要把群消息交给 Agent 消费时使用。",
+  "module": "wcm.bridge",
+  "entrypoints": {
+    "cli": ["bridge"],
+    "python": "wcm.bridge.extract"
+  },
+  "contracts": {
+    "input": "config/group_config.yaml + 本地微信导出",
+    "output": "data/messages.jsonl（schemas/message.schema.json）",
+    "requires_human_review": false
+  },
+  "triggers": ["导出群消息", "提取聊天记录", "把群消息拿出来", "采集微信群", "wechat export"],
+  "capabilities": [
+    "三种适配器：jsonl / chatlog HTTP API / wechat-cli 子进程",
+    "字段归一化：time|createTime|timestamp、sender|talker|from、type 数字码 1/3/34/49/10000",
+    "appmsg XML 解析：从 <title>/<url> 提取文件与链接标题",
+    "时间窗口过滤与去重，输出确定性排序"
+  ],
+  "boundaries": [
+    "不解密微信数据库（解密由 chatlog / wechat-cli 负责）",
+    "不修改源数据，不回复消息",
+    "不猜测缺失字段的含义：字段缺失直接报 SchemaError"
+  ],
+  "requires": {
+    "python": ">=3.10",
+    "packages": [],
+    "env": ["WCM_SOURCE", "WCM_CHATLOG_API", "WCM_WECHAT_CLI"]
+  },
+  "side_effects": ["写入 data/messages.jsonl", "写入 data/tmp/ 下的窗口对比文件（--days 多次运行时）"]
+}

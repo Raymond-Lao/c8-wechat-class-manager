@@ -1,0 +1,222 @@
+[
+  {
+    "student_id": "S01",
+    "wechat_id": "wx_u001",
+    "nickname": "李瑞翔",
+    "name_en": "Li Ruixiang",
+    "major": "计算机科学与技术",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["Python", "系统设计", "Agent", "文档写作"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S02",
+    "wechat_id": "wx_u002",
+    "nickname": "张雨桐",
+    "name_en": "Zhang Yutong",
+    "major": "数据科学与大数据技术",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["数据分析", "可视化", "SQL"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S03",
+    "wechat_id": "wx_u003",
+    "nickname": "王浩然",
+    "name_en": "Wang Haoran",
+    "major": "软件工程",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["后端", "Java", "接口设计"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S04",
+    "wechat_id": "wx_u004",
+    "nickname": "陈思远",
+    "name_en": "Chen Siyuan",
+    "major": "人工智能",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["机器学习", "PyTorch", "Prompt"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S05",
+    "wechat_id": "wx_u005",
+    "nickname": "刘子涵",
+    "name_en": "Liu Zihan",
+    "major": "数字媒体技术",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["前端", "UI设计", "动效"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S06",
+    "wechat_id": "wx_u006",
+    "nickname": "赵晨曦",
+    "name_en": "Zhao Chenxi",
+    "major": "电子信息工程",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["嵌入式", "硬件", "测试"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S07",
+    "wechat_id": "wx_u007",
+    "nickname": "孙嘉怡",
+    "name_en": "Sun Jiayi",
+    "major": "工商管理",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["项目管理", "PPT", "文案"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S08",
+    "wechat_id": "wx_u008",
+    "nickname": "周牧之",
+    "name_en": "Zhou Muzhi",
+    "major": "软件工程",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["Python", "爬虫", "自动化"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S09",
+    "wechat_id": "wx_u009",
+    "nickname": "吴梓萱",
+    "name_en": "Wu Zixuan",
+    "major": "英语",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["翻译", "写作", "跨文化"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S10",
+    "wechat_id": "wx_u010",
+    "nickname": "郑博文",
+    "name_en": "Zheng Bowen",
+    "major": "计算机科学与技术",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["算法", "C++", "竞赛"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S11",
+    "wechat_id": "wx_u011",
+    "nickname": "冯乐言",
+    "name_en": "Feng Leyan",
+    "major": "新闻传播",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["内容运营", "公众号", "采访"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S12",
+    "wechat_id": "wx_u012",
+    "nickname": "陈嘉禾",
+    "name_en": "Chen Jiahe",
+    "major": "数据科学",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["统计", "R", "实验设计"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S13",
+    "wechat_id": "wx_u013",
+    "nickname": "林暮雪",
+    "name_en": "Lin Muxue",
+    "major": "视觉传达设计",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["设计", "Figma", "信息图"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S14",
+    "wechat_id": "wx_u014",
+    "nickname": "何书宁",
+    "name_en": "He Shuning",
+    "major": "教育学",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["课程设计", "评测", "访谈"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S15",
+    "wechat_id": "wx_u015",
+    "nickname": "高远航",
+    "name_en": "Gao Yuanhang",
+    "major": "自动化",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["控制", "ROS", "仿真"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S16",
+    "wechat_id": "wx_u016",
+    "nickname": "罗清和",
+    "name_en": "Luo Qinghe",
+    "major": "信息安全",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["安全", "逆向", "取证"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S17",
+    "wechat_id": "wx_u017",
+    "nickname": "谢知微",
+    "name_en": "Xie Zhiwei",
+    "major": "汉语言文学",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["写作", "编辑", "校对"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S18",
+    "wechat_id": "wx_u018",
+    "nickname": "唐予安",
+    "name_en": "Tang Yuan",
+    "major": "人工智能",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["NLP", "向量检索", "评测"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S19",
+    "wechat_id": "wx_u019",
+    "nickname": "邓亦舟",
+    "name_en": "Deng Yizhou",
+    "major": "软件工程",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["测试", "DevOps", "文档"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S20",
+    "wechat_id": "wx_u020",
+    "nickname": "蒋南星",
+    "name_en": "Jiang Nanxing",
+    "major": "电子商务",
+    "enrollment_date": "2026-09-01",
+    "skill_tags": ["运营", "数据分析", "增长"],
+    "role": "student",
+    "cohort": "Elite20-2026"
+  }
+]

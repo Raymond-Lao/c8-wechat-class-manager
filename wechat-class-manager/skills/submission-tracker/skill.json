@@ -1,0 +1,34 @@
+{
+  "name": "submission-tracker",
+  "version": "0.3.0",
+  "description": "从群文件消息检测挑战提交，按（学生×挑战）48 小时窗口归并，比对必交清单得出完整/不齐/未交，输出提交矩阵与缺交清单。",
+  "module": "wcm.detector",
+  "entrypoints": {
+    "cli": ["detect"],
+    "python": "wcm.detector.SubmissionDetector.detect"
+  },
+  "contracts": {
+    "input": "Message[]（已分类）+ challenges.yaml 的 required_kinds",
+    "output": "Submission[] + Claim[]；data/out/submissions.json（矩阵/缺失/明细）",
+    "requires_human_review": false
+  },
+  "triggers": ["谁没交", "提交矩阵", "还有谁没提交", "缺哪一份", "提交情况"],
+  "capabilities": [
+    "文件名规范解析：姓名_C编号_类型（proposal/demo/AI日志/拿来说明/拿来更新/AAR/产出）",
+    "窗口归并：48 小时内多次上传合并为一次提交",
+    "完整性门禁：required_kinds − present_kinds = missing_kinds",
+    "主张与事实分离：只有文字声称提交而无附件 → Claim（claimed_no_file）",
+    "学生×挑战覆盖矩阵（✅/⚠️/—）"
+  ],
+  "boundaries": [
+    "不替学生补记录：命名不规范就是老师看不见",
+    "不做成绩判定，只给完整性事实",
+    "不识别压缩包内部文件（zip 视为单一交付物）"
+  ],
+  "requires": {
+    "python": ">=3.10",
+    "packages": [],
+    "env": []
+  },
+  "side_effects": ["--output 指定的 JSON（矩阵/缺交/主张）"]
+}

@@ -1,0 +1,602 @@
+[
+  {
+    "qa_id": "qa_0014",
+    "question_msg_id": "m00361",
+    "question": "C4 的 SKILL.md 有模板吗？frontmatter 里必须写什么字段？",
+    "asker_id": "wx_alias_009",
+    "asker_name": "同学I",
+    "asked_at": "2026-11-11T10:01:10+08:00",
+    "answer_msg_id": "m00362",
+    "answer": "有模板，在群文件《SKILL.md 模板》。frontmatter 至少写 name 和 description，description 里要包含触发词。",
+    "answerer_id": "wx_staff_001",
+    "answerer_name": "教师1",
+    "answered_at": "2026-11-11T11:09:10+08:00",
+    "topic_tags": [
+      "技能分享",
+      "SKILL.md",
+      "模板"
+    ],
+    "quality_score": 0.985,
+    "challenge_ref": "C4",
+    "latency_minutes": 68
+  },
+  {
+    "qa_id": "qa_0021",
+    "question_msg_id": "m00525",
+    "question": "git push 报错 rejected non-fast-forward 怎么解决？",
+    "asker_id": "wx_alias_018",
+    "asker_name": "同学R",
+    "asked_at": "2026-11-20T21:05:38+08:00",
+    "answer_msg_id": "m00527",
+    "answer": "先 git pull --rebase 再 push；如果是多人协作，先确认没人在同一个分支上改。",
+    "answerer_id": "wx_staff_001",
+    "answerer_name": "教师1",
+    "answered_at": "2026-11-20T21:24:38+08:00",
+    "topic_tags": [
+      "general"
+    ],
+    "quality_score": 0.902,
+    "challenge_ref": null,
+    "latency_minutes": 19
+  },
+  {
+    "qa_id": "qa_0002",
+    "question_msg_id": "m00039",
+    "question": "C1 的译文需要用双语对照吗？还是只要中文？",
+    "asker_id": "wx_alias_011",
+    "asker_name": "同学K",
+    "asked_at": "2026-10-21T20:55:42+08:00",
+    "answer_msg_id": "m00045",
+    "answer": "双语对照更清楚：左边原文右边译文，老师看的时候不用来回翻。只交中文也行，但对照版更容易看出你哪里做了取舍。",
+    "answerer_id": "wx_alias_002",
+    "answerer_name": "同学B",
+    "answered_at": "2026-10-21T22:13:42+08:00",
+    "topic_tags": [
+      "翻译"
+    ],
+    "quality_score": 0.892,
+    "challenge_ref": "C1",
+    "latency_minutes": 78
+  },
+  {
+    "qa_id": "qa_0019",
+    "question_msg_id": "m00474",
+    "question": "C5 的仓库必须 public 吗？private 能不能提交？",
+    "asker_id": "wx_alias_012",
+    "asker_name": "同学L",
+    "asked_at": "2026-11-18T14:31:07+08:00",
+    "answer_msg_id": "m00476",
+    "answer": "private 也行，但必须把老师加成 collaborator，否则验证人打不开就等于没交。",
+    "answerer_id": "wx_alias_018",
+    "answerer_name": "同学R",
+    "answered_at": "2026-11-18T15:47:07+08:00",
+    "topic_tags": [
+      "GitHub",
+      "仓库",
+      "提交"
+    ],
+    "quality_score": 0.873,
+    "challenge_ref": "C5",
+    "latency_minutes": 76
+  },
+  {
+    "qa_id": "qa_0009",
+    "question_msg_id": "m00240",
+    "question": "C3 的 quality 评分是助教手动打还是有工具？",
+    "asker_id": "wx_alias_004",
+    "asker_name": "同学D",
+    "asked_at": "2026-11-02T21:23:47+08:00",
+    "answer_msg_id": "m00243",
+    "answer": "我理解是 C8 需要 proposal + demo + AI日志 + 拿来说明 + AAR，如果不确定可以 @助教2 确认一下。",
+    "answerer_id": "wx_alias_008",
+    "answerer_name": "同学H",
+    "answered_at": "2026-11-02T21:48:47+08:00",
+    "topic_tags": [
+      "群内参与",
+      "AAR",
+      "proposal",
+      "demo"
+    ],
+    "quality_score": 0.864,
+    "challenge_ref": "C3",
+    "latency_minutes": 25
+  },
+  {
+    "qa_id": "qa_0006",
+    "question_msg_id": "m00131",
+    "question": "请问论文里引用的文献必须是近五年的吗？",
+    "asker_id": "wx_alias_009",
+    "asker_name": "同学I",
+    "asked_at": "2026-10-27T11:35:04+08:00",
+    "answer_msg_id": "m00133",
+    "answer": "我理解是 C8 需要 proposal + demo + AI日志 + 拿来说明 + AAR，如果不确定可以 @助教2 确认一下。",
+    "answerer_id": "wx_alias_015",
+    "answerer_name": "同学O",
+    "answered_at": "2026-10-27T12:28:04+08:00",
+    "topic_tags": [
+      "AAR",
+      "proposal",
+      "demo",
+      "论文"
+    ],
+    "quality_score": 0.861,
+    "challenge_ref": "C2",
+    "latency_minutes": 53
+  },
+  {
+    "qa_id": "qa_0012",
+    "question_msg_id": "m00342",
+    "question": "请问 C4 分享的技能必须是自己写的代码吗，可以封装开源项目吗？",
+    "asker_id": "wx_alias_013",
+    "asker_name": "同学M",
+    "asked_at": "2026-11-09T15:55:10+08:00",
+    "answer_msg_id": "m00343",
+    "answer": "可以封装开源项目，但要在 拿来说明 里写清楚你封装了什么、改了什么，不能只贴链接。",
+    "answerer_id": "wx_alias_008",
+    "answerer_name": "同学H",
+    "answered_at": "2026-11-09T16:19:10+08:00",
+    "topic_tags": [
+      "技能分享"
+    ],
+    "quality_score": 0.859,
+    "challenge_ref": "C4",
+    "latency_minutes": 24
+  },
+  {
+    "qa_id": "qa_0004",
+    "question_msg_id": "m00079",
+    "question": "C1 翻译的字数有下限吗，我选的原文只有 800 词会不会太少？",
+    "asker_id": "wx_alias_012",
+    "asker_name": "同学L",
+    "asked_at": "2026-10-23T20:24:00+08:00",
+    "answer_msg_id": "m00085",
+    "answer": "800 词够了，评分看的是准确度和术语一致性，不是字数。原文太短反而不好体现难点。",
+    "answerer_id": "wx_alias_004",
+    "answerer_name": "同学D",
+    "answered_at": "2026-10-23T21:10:00+08:00",
+    "topic_tags": [
+      "翻译"
+    ],
+    "quality_score": 0.857,
+    "challenge_ref": "C1",
+    "latency_minutes": 46
+  },
+  {
+    "qa_id": "qa_0015",
+    "question_msg_id": "m00379",
+    "question": "C4 的技能可以被别人直接拿去用吗，需要打包成什么格式？",
+    "asker_id": "wx_alias_010",
+    "asker_name": "同学J",
+    "asked_at": "2026-11-12T15:34:14+08:00",
+    "answer_msg_id": "m00380",
+    "answer": "目录 + SKILL.md 就能被识别，不需要打包；如果带依赖，写清楚安装步骤。",
+    "answerer_id": "wx_alias_002",
+    "answerer_name": "同学B",
+    "answered_at": "2026-11-12T15:54:14+08:00",
+    "topic_tags": [
+      "技能分享",
+      "SKILL.md"
+    ],
+    "quality_score": 0.856,
+    "challenge_ref": "C4",
+    "latency_minutes": 20
+  },
+  {
+    "qa_id": "qa_0018",
+    "question_msg_id": "m00456",
+    "question": "GitHub 的 issue 模板要自己做吗？",
+    "asker_id": "wx_alias_006",
+    "asker_name": "同学F",
+    "asked_at": "2026-11-17T11:35:23+08:00",
+    "answer_msg_id": "m00457",
+    "answer": "不用，但建议开 2–3 个 issue 记录已知问题和后续计划，能体现协作过程。",
+    "answerer_id": "wx_alias_012",
+    "answerer_name": "同学L",
+    "answered_at": "2026-11-17T12:09:23+08:00",
+    "topic_tags": [
+      "GitHub",
+      "模板"
+    ],
+    "quality_score": 0.855,
+    "challenge_ref": "C5",
+    "latency_minutes": 34
+  },
+  {
+    "qa_id": "qa_0013",
+    "question_msg_id": "m00351",
+    "question": "C4 需要现场演示吗，还是交文档就行？",
+    "asker_id": "wx_alias_001",
+    "asker_name": "同学A",
+    "asked_at": "2026-11-10T14:40:44+08:00",
+    "answer_msg_id": "m00354",
+    "answer": "我理解是 每个 challenge 至少交产出 + AI 日志 + 拿来说明三件，如果不确定可以 @助教2 确认一下。",
+    "answerer_id": "wx_alias_007",
+    "answerer_name": "同学G",
+    "answered_at": "2026-11-10T16:15:44+08:00",
+    "topic_tags": [
+      "技能分享"
+    ],
+    "quality_score": 0.839,
+    "challenge_ref": "C4",
+    "latency_minutes": 95
+  },
+  {
+    "qa_id": "qa_0022",
+    "question_msg_id": "m00566",
+    "question": "C6 的 Web App 部署到哪里？学校服务器还是公网？",
+    "asker_id": "wx_alias_002",
+    "asker_name": "同学B",
+    "asked_at": "2026-11-23T21:01:11+08:00",
+    "answer_msg_id": "m00568",
+    "answer": "公网优先，Vercel/Render 都行；学校服务器需要开端口，流程较慢。",
+    "answerer_id": "wx_staff_001",
+    "answerer_name": "教师1",
+    "answered_at": "2026-11-23T22:10:11+08:00",
+    "topic_tags": [
+      "Web App",
+      "部署"
+    ],
+    "quality_score": 0.828,
+    "challenge_ref": "C6",
+    "latency_minutes": 69
+  },
+  {
+    "qa_id": "qa_0017",
+    "question_msg_id": "m00444",
+    "question": "C5 的 commit 记录老师能看到吗，还是只看仓库链接？",
+    "asker_id": "wx_alias_006",
+    "asker_name": "同学F",
+    "asked_at": "2026-11-16T10:13:21+08:00",
+    "answer_msg_id": "m00445",
+    "answer": "看 commit 记录，主要看是不是渐进提交，一次性灌进去的会被问。",
+    "answerer_id": "wx_staff_001",
+    "answerer_name": "教师1",
+    "answered_at": "2026-11-16T10:41:21+08:00",
+    "topic_tags": [
+      "GitHub",
+      "仓库",
+      "提交"
+    ],
+    "quality_score": 0.819,
+    "challenge_ref": "C5",
+    "latency_minutes": 28
+  },
+  {
+    "qa_id": "qa_0008",
+    "question_msg_id": "m00188",
+    "question": "问一下，C2 的评分里 methodology 占比多少？",
+    "asker_id": "wx_alias_001",
+    "asker_name": "同学A",
+    "asked_at": "2026-10-30T15:58:07+08:00",
+    "answer_msg_id": "m00189",
+    "answer": "methodology 30%，结果 25%，写作 25%，引用规范 20%。",
+    "answerer_id": "wx_alias_002",
+    "answerer_name": "同学B",
+    "answered_at": "2026-10-30T16:27:07+08:00",
+    "topic_tags": [
+      "论文"
+    ],
+    "quality_score": 0.817,
+    "challenge_ref": "C2",
+    "latency_minutes": 29
+  },
+  {
+    "qa_id": "qa_0026",
+    "question_msg_id": "m00624",
+    "question": "部署到 Vercel 之后国内访问很慢，有什么替代方案？",
+    "asker_id": "wx_alias_018",
+    "asker_name": "同学R",
+    "asked_at": "2026-11-27T14:21:13+08:00",
+    "answer_msg_id": "m00625",
+    "answer": "可以换 Cloudflare Pages，或者用国内服务器 + 备案域名；先测速再决定。",
+    "answerer_id": "wx_staff_001",
+    "answerer_name": "教师1",
+    "answered_at": "2026-11-27T14:28:13+08:00",
+    "topic_tags": [
+      "Web App",
+      "部署",
+      "域名"
+    ],
+    "quality_score": 0.817,
+    "challenge_ref": "C6",
+    "latency_minutes": 7
+  },
+  {
+    "qa_id": "qa_0016",
+    "question_msg_id": "m00407",
+    "question": "SKILL.md 里的 triggers 怎么写才能被 Claude Code 正确识别？",
+    "asker_id": "wx_alias_014",
+    "asker_name": "同学N",
+    "asked_at": "2026-11-13T15:01:00+08:00",
+    "answer_msg_id": "m00408",
+    "answer": "把用户会说的自然语言写进 description，别只写关键词堆砌，模型是按语义匹配的。",
+    "answerer_id": "wx_staff_001",
+    "answerer_name": "教师1",
+    "answered_at": "2026-11-13T16:06:00+08:00",
+    "topic_tags": [
+      "技能分享",
+      "SKILL.md",
+      "模型"
+    ],
+    "quality_score": 0.812,
+    "challenge_ref": "C4",
+    "latency_minutes": 65
+  },
+  {
+    "qa_id": "qa_0030",
+    "question_msg_id": "m00695",
+    "question": "请问 C8 的 demo 可以是本地跑的原型吗，必须部署吗？",
+    "asker_id": "wx_alias_013",
+    "asker_name": "同学M",
+    "asked_at": "2026-12-01T22:43:00+08:00",
+    "answer_msg_id": "m00697",
+    "answer": "本地能跑通的原型可以，但要有一段能复现的验证记录，最好有录屏。",
+    "answerer_id": "wx_staff_001",
+    "answerer_name": "教师1",
+    "answered_at": "2026-12-01T22:58:00+08:00",
+    "topic_tags": [
+      "真实项目落地",
+      "demo",
+      "部署"
+    ],
+    "quality_score": 0.811,
+    "challenge_ref": "C8",
+    "latency_minutes": 15
+  },
+  {
+    "qa_id": "qa_0011",
+    "question_msg_id": "m00261",
+    "question": "C3 群内参与是怎么算分的？发言条数还是质量？",
+    "asker_id": "wx_alias_014",
+    "asker_name": "同学N",
+    "asked_at": "2026-11-04T10:16:27+08:00",
+    "answer_msg_id": "m00262",
+    "answer": "质量为主：有效发言（提问、回答、有信息量的讨论）计分，纯表情和刷屏不计。",
+    "answerer_id": "wx_alias_013",
+    "answerer_name": "同学M",
+    "answered_at": "2026-11-04T11:00:27+08:00",
+    "topic_tags": [
+      "群内参与"
+    ],
+    "quality_score": 0.807,
+    "challenge_ref": "C3",
+    "latency_minutes": 44
+  },
+  {
+    "qa_id": "qa_0020",
+    "question_msg_id": "m00494",
+    "question": "请问 GitHub 那边 README 里要不要写 license？",
+    "asker_id": "wx_alias_003",
+    "asker_name": "同学C",
+    "asked_at": "2026-11-19T11:30:45+08:00",
+    "answer_msg_id": "m00495",
+    "answer": "建议写，MIT 最省事；没有 license 别人默认不能复用你的代码。",
+    "answerer_id": "wx_alias_002",
+    "answerer_name": "同学B",
+    "answered_at": "2026-11-19T12:30:45+08:00",
+    "topic_tags": [
+      "GitHub",
+      "README"
+    ],
+    "quality_score": 0.805,
+    "challenge_ref": "C5",
+    "latency_minutes": 60
+  },
+  {
+    "qa_id": "qa_0025",
+    "question_msg_id": "m00619",
+    "question": "C6 需要做登录吗，还是静态页面也算？",
+    "asker_id": "wx_alias_019",
+    "asker_name": "同学S",
+    "asked_at": "2026-11-26T20:27:01+08:00",
+    "answer_msg_id": "m00620",
+    "answer": "静态页面算交付，但没有写操作的话价值有限，至少加一个表单。",
+    "answerer_id": "wx_staff_001",
+    "answerer_name": "教师1",
+    "answered_at": "2026-11-26T20:53:01+08:00",
+    "topic_tags": [
+      "Web App"
+    ],
+    "quality_score": 0.804,
+    "challenge_ref": "C6",
+    "latency_minutes": 26
+  },
+  {
+    "qa_id": "qa_0027",
+    "question_msg_id": "m00668",
+    "question": "请问 C7 传播数据要截图吗，还是给后台链接？",
+    "asker_id": "wx_alias_011",
+    "asker_name": "同学K",
+    "asked_at": "2026-11-30T14:07:01+08:00",
+    "answer_msg_id": "m00670",
+    "answer": "后台截图 + 链接都给，截图能证明是真实发布而不是本地草稿。",
+    "answerer_id": "wx_staff_001",
+    "answerer_name": "教师1",
+    "answered_at": "2026-11-30T15:23:01+08:00",
+    "topic_tags": [
+      "内容传播"
+    ],
+    "quality_score": 0.803,
+    "challenge_ref": "C7",
+    "latency_minutes": 76
+  },
+  {
+    "qa_id": "qa_0023",
+    "question_msg_id": "m00579",
+    "question": "请问 C6 一定要有域名吗，用 IP 访问算不算上线？",
+    "asker_id": "wx_alias_007",
+    "asker_name": "同学G",
+    "asked_at": "2026-11-24T15:27:56+08:00",
+    "answer_msg_id": "m00580",
+    "answer": "IP 访问算上线，但要能稳定打开；域名是加分项不是必需项。",
+    "answerer_id": "wx_staff_001",
+    "answerer_name": "教师1",
+    "answered_at": "2026-11-24T16:37:56+08:00",
+    "topic_tags": [
+      "Web App",
+      "域名"
+    ],
+    "quality_score": 0.8,
+    "challenge_ref": "C6",
+    "latency_minutes": 70
+  },
+  {
+    "qa_id": "qa_0024",
+    "question_msg_id": "m00602",
+    "question": "C6 前端用 React 还是纯 HTML 都可以吗？",
+    "asker_id": "wx_alias_013",
+    "asker_name": "同学M",
+    "asked_at": "2026-11-25T20:19:08+08:00",
+    "answer_msg_id": "m00603",
+    "answer": "都可以，评分看的是能不能用、有没有真实数据，不看框架。",
+    "answerer_id": "wx_staff_001",
+    "answerer_name": "教师1",
+    "answered_at": "2026-11-25T20:26:08+08:00",
+    "topic_tags": [
+      "Web App",
+      "前端"
+    ],
+    "quality_score": 0.799,
+    "challenge_ref": "C6",
+    "latency_minutes": 7
+  },
+  {
+    "qa_id": "qa_0001",
+    "question_msg_id": "m00013",
+    "question": "请问 C1 里专有名词的术语表要单独出一份文件吗？",
+    "asker_id": "wx_alias_008",
+    "asker_name": "同学H",
+    "asked_at": "2026-10-19T15:41:16+08:00",
+    "answer_msg_id": "m00014",
+    "answer": "单独出一份更稳妥，命名成 姓名_C1_术语表.md，和译文一起交。",
+    "answerer_id": "wx_alias_012",
+    "answerer_name": "同学L",
+    "answered_at": "2026-10-19T16:18:16+08:00",
+    "topic_tags": [
+      "翻译",
+      "命名",
+      "术语表"
+    ],
+    "quality_score": 0.798,
+    "challenge_ref": "C1",
+    "latency_minutes": 37
+  },
+  {
+    "qa_id": "qa_0007",
+    "question_msg_id": "m00154",
+    "question": "C2 的综述部分可以复用 C1 的术语表吗？",
+    "asker_id": "wx_alias_014",
+    "asker_name": "同学N",
+    "asked_at": "2026-10-28T20:39:42+08:00",
+    "answer_msg_id": "m00155",
+    "answer": "可以复用术语，但要重写句子；直接贴 C1 的段落会被判重复。",
+    "answerer_id": "wx_alias_019",
+    "answerer_name": "同学S",
+    "answered_at": "2026-10-28T21:04:42+08:00",
+    "topic_tags": [
+      "论文",
+      "术语表"
+    ],
+    "quality_score": 0.789,
+    "challenge_ref": "C2",
+    "latency_minutes": 25
+  },
+  {
+    "qa_id": "qa_0005",
+    "question_msg_id": "m00128",
+    "question": "C2 需要用 LaTeX 排版吗，Word 行不行？",
+    "asker_id": "wx_alias_019",
+    "asker_name": "同学S",
+    "asked_at": "2026-10-26T14:02:35+08:00",
+    "answer_msg_id": "m00129",
+    "answer": "Word 完全没问题，格式看的是结构是否规范，不是工具。",
+    "answerer_id": "wx_alias_005",
+    "answerer_name": "同学E",
+    "answered_at": "2026-10-26T14:52:35+08:00",
+    "topic_tags": [
+      "论文"
+    ],
+    "quality_score": 0.781,
+    "challenge_ref": "C2",
+    "latency_minutes": 50
+  },
+  {
+    "qa_id": "qa_0003",
+    "question_msg_id": "m00059",
+    "question": "C1 的原文可以选技术文档吗，还是必须是论文？",
+    "asker_id": "wx_alias_012",
+    "asker_name": "同学L",
+    "asked_at": "2026-10-22T11:36:06+08:00",
+    "answer_msg_id": "m00060",
+    "answer": "技术文档可以，但要有明确作者和发布方，方便核对原文。",
+    "answerer_id": "wx_alias_009",
+    "answerer_name": "同学I",
+    "answered_at": "2026-10-22T12:28:06+08:00",
+    "topic_tags": [
+      "翻译",
+      "论文"
+    ],
+    "quality_score": 0.775,
+    "challenge_ref": "C1",
+    "latency_minutes": 52
+  },
+  {
+    "qa_id": "qa_0029",
+    "question_msg_id": "m00686",
+    "question": "C8 的 AAR 是每周都要交吗？",
+    "asker_id": "wx_alias_001",
+    "asker_name": "同学A",
+    "asked_at": "2026-12-01T22:04:00+08:00",
+    "answer_msg_id": "m00700",
+    "answer": "至少 3 个，并且每个都要写清楚 adopted / removed / improved，只列链接不算。",
+    "answerer_id": "wx_staff_001",
+    "answerer_name": "教师1",
+    "answered_at": "2026-12-01T23:11:00+08:00",
+    "topic_tags": [
+      "真实项目落地",
+      "AAR"
+    ],
+    "quality_score": 0.62,
+    "challenge_ref": "C8",
+    "latency_minutes": 67
+  },
+  {
+    "qa_id": "qa_0028",
+    "question_msg_id": "m00678",
+    "question": "C7 可以发在小红书上吗，还是只能公众号？",
+    "asker_id": "wx_alias_006",
+    "asker_name": "同学F",
+    "asked_at": "2026-12-01T15:36:41+08:00",
+    "answer_msg_id": "m00679",
+    "answer": "平台不限，公众号/小红书/知乎都行，同一篇内容多平台分发更好。",
+    "answerer_id": "wx_alias_005",
+    "answerer_name": "同学E",
+    "answered_at": "2026-12-01T17:04:41+08:00",
+    "topic_tags": [
+      "内容传播",
+      "公众号"
+    ],
+    "quality_score": 0.568,
+    "challenge_ref": "C7",
+    "latency_minutes": 88
+  },
+  {
+    "qa_id": "qa_0010",
+    "question_msg_id": "m00246",
+    "question": "C3 只潜水不发言是不是就没分了？",
+    "asker_id": "wx_alias_005",
+    "asker_name": "同学E",
+    "asked_at": "2026-11-03T11:26:28+08:00",
+    "answer_msg_id": "m00272",
+    "answer": "每周 3 次有效发言是及格线，超过按质量加权。",
+    "answerer_id": "wx_staff_001",
+    "answerer_name": "教师1",
+    "answered_at": "2026-11-05T12:25:22+08:00",
+    "topic_tags": [
+      "群内参与"
+    ],
+    "quality_score": 0.337,
+    "challenge_ref": "C3",
+    "latency_minutes": 2938
+  }
+]

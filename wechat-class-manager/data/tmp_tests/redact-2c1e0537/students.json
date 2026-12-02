@@ -1,0 +1,202 @@
+[
+  {
+    "student_id": "S01",
+    "wechat_id": "wx_alias_001",
+    "nickname": "同学A",
+    "name_en": "Student 01",
+    "major": "计算机科学与技术",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S02",
+    "wechat_id": "wx_alias_002",
+    "nickname": "同学B",
+    "name_en": "Student 02",
+    "major": "数据科学与大数据技术",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S03",
+    "wechat_id": "wx_alias_003",
+    "nickname": "同学C",
+    "name_en": "Student 03",
+    "major": "软件工程",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S04",
+    "wechat_id": "wx_alias_004",
+    "nickname": "同学D",
+    "name_en": "Student 04",
+    "major": "人工智能",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S05",
+    "wechat_id": "wx_alias_005",
+    "nickname": "同学E",
+    "name_en": "Student 05",
+    "major": "数字媒体技术",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S06",
+    "wechat_id": "wx_alias_006",
+    "nickname": "同学F",
+    "name_en": "Student 06",
+    "major": "电子信息工程",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S07",
+    "wechat_id": "wx_alias_007",
+    "nickname": "同学G",
+    "name_en": "Student 07",
+    "major": "工商管理",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S08",
+    "wechat_id": "wx_alias_008",
+    "nickname": "同学H",
+    "name_en": "Student 08",
+    "major": "软件工程",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S09",
+    "wechat_id": "wx_alias_009",
+    "nickname": "同学I",
+    "name_en": "Student 09",
+    "major": "英语",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S10",
+    "wechat_id": "wx_alias_010",
+    "nickname": "同学J",
+    "name_en": "Student 10",
+    "major": "计算机科学与技术",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S11",
+    "wechat_id": "wx_alias_011",
+    "nickname": "同学K",
+    "name_en": "Student 11",
+    "major": "新闻传播",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S12",
+    "wechat_id": "wx_alias_012",
+    "nickname": "同学L",
+    "name_en": "Student 12",
+    "major": "数据科学",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S13",
+    "wechat_id": "wx_alias_013",
+    "nickname": "同学M",
+    "name_en": "Student 13",
+    "major": "视觉传达设计",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S14",
+    "wechat_id": "wx_alias_014",
+    "nickname": "同学N",
+    "name_en": "Student 14",
+    "major": "教育学",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S15",
+    "wechat_id": "wx_alias_015",
+    "nickname": "同学O",
+    "name_en": "Student 15",
+    "major": "自动化",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S16",
+    "wechat_id": "wx_alias_016",
+    "nickname": "同学P",
+    "name_en": "Student 16",
+    "major": "信息安全",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S17",
+    "wechat_id": "wx_alias_017",
+    "nickname": "同学Q",
+    "name_en": "Student 17",
+    "major": "汉语言文学",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S18",
+    "wechat_id": "wx_alias_018",
+    "nickname": "同学R",
+    "name_en": "Student 18",
+    "major": "人工智能",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S19",
+    "wechat_id": "wx_alias_019",
+    "nickname": "同学S",
+    "name_en": "Student 19",
+    "major": "软件工程",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  },
+  {
+    "student_id": "S20",
+    "wechat_id": "wx_alias_020",
+    "nickname": "同学T",
+    "name_en": "Student 20",
+    "major": "电子商务",
+    "enrollment_date": "2026-09-01",
+    "role": "student",
+    "cohort": "Elite20-2026"
+  }
+]

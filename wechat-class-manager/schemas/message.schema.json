@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/elite20/wechat-class-manager/schemas/message.schema.json",
+  "title": "Normalized WeChat message",
+  "description": "Layer 1 output contract. One JSON object per line in data/messages.jsonl.",
+  "type": "object",
+  "required": ["msg_id", "timestamp", "sender", "type"],
+  "additionalProperties": false,
+  "properties": {
+    "msg_id": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Stable message id (from the export, or derived from sender+timestamp+content hash)."
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}T\\d{2}:\\d{2}:\\d{2}(?:\\.\\d+)?(?:Z|[+-]\\d{2}:\\d{2})$",
+      "description": "ISO-8601 with explicit offset; WeChat exports local time, so +08:00 is normal."
+    },
+    "sender": {
+      "type": "object",
+      "required": ["wechat_id", "nickname"],
+      "additionalProperties": false,
+      "properties": {
+        "wechat_id": {"type": "string", "minLength": 1},
+        "nickname": {"type": "string", "minLength": 1, "description": "群昵称 / 备注名，用于匹配 roster"}
+      }
+    },
+    "type": {
+      "enum": ["text", "image", "file", "voice", "link", "system"],
+      "description": "Coarse type. WeChat's numeric codes (1/3/34/43/47/49/10000) are folded here."
+    },
+    "content": {"type": "string", "description": "Text body; for appmsg the <title> is extracted."},
+    "media_ref": {
+      "type": ["string", "null"],
+      "description": "Attachment path or URL. 群文件/李瑞翔/李瑞翔_C5_产出.md style paths are understood by the detector."
+    },
+    "reply_to": {"type": ["string", "null"], "description": "Quoted message id, when the client recorded a quote."},
+    "intent": {
+      "enum": ["submission", "question", "answer", "discussion", "announcement", "resource", "social", "system", null],
+      "description": "Layer 2 annotation; null before classification."
+    },
+    "confidence": {"type": ["number", "null"], "minimum": 0, "maximum": 1},
+    "classifier": {"enum": ["rules", "llm", null], "description": "Which engine produced the label."},
+    "challenge_ref": {
+      "type": ["string", "null"],
+      "pattern": "^C[1-8]$",
+      "description": "Challenge this message is about, when confidently linked."
+    },
+    "is_from_teacher": {"type": "boolean", "description": "Set by matching the roster, not by the export."}
+  }
+}

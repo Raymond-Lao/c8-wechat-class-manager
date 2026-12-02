@@ -1,0 +1,36 @@
+group:
+  name: Elite20 AI+X 2026秋季班
+  platform: wechat
+  group_id: elite20_2026_autumn
+  timezone: Asia/Shanghai
+  member_count: 21
+
+students_file: data/students.json
+
+teachers:
+  - wechat_id: wx_teacher_01
+    nickname: 王老师
+    role: teacher
+  - wechat_id: wx_assistant_01
+    nickname: 助教-小林
+    role: assistant
+
+source:
+  type: jsonl
+  path: data/messages.jsonl
+  note: "default adapter reads a JSONL export; set WCM_SOURCE=chatlog or wechat-cli to use a live local exporter (see SETUP.md)"
+  chatlog_api: http://127.0.0.1:5030
+  wechat_cli_bin: wechat-cli
+
+routing:
+  submission_window_hours: 48
+  question_answer_window_hours: 72
+  silent_days: 7
+  deadline_warning_days: 3
+  activity_drop_ratio: 0.5
+  low_completion_threshold: 0.3
+  discussion_window_minutes: 30
+
+naming:
+  submission_pattern: "^(?P<name>[^_]+)_C(?P<cid>[0-9]+)(?P<sub>[A-Z]?)_(?P<kind>proposal|demo|AI日志|拿来说明|拿来更新|AAR|W[0-9]+_产出|产出)"
+  allowed_extensions: [.md, .pdf, .zip, .py, .json, .mp4, .png, .jpg, .xlsx, .docx]

@@ -1,0 +1,12 @@
+[
+  {
+    "wechat_id": "wx_staff_001",
+    "nickname": "教师1",
+    "role": "teacher"
+  },
+  {
+    "wechat_id": "wx_staff_002",
+    "nickname": "助教2",
+    "role": "assistant"
+  }
+]

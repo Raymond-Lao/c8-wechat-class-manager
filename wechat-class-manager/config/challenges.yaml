@@ -1,0 +1,69 @@
+﻿course: Elite20 AI+X 2026 秋季班
+term: 2026-Autumn
+owner: 班主任-王老师
+description: "Elite20 AI+X 实验班的 8 个挑战（C1–C8）配置。signal_keywords 是挑战关联器的第一层信号，required_kinds 是提交检测器的完整性基线。"
+challenges:
+  - id: C1
+    name_cn: 翻译
+    name_en: Translation
+    due_date: "2026-10-25"
+    level_target: Bronze
+    signal_keywords: [C1, 翻译, 译文, 双语, 术语表]
+    required_kinds: [产出, AI日志, 拿来说明]
+    weight: 1
+  - id: C2
+    name_cn: 论文
+    name_en: Academic Paper
+    due_date: "2026-11-01"
+    level_target: Bronze
+    signal_keywords: [C2, 论文, abstract, 文献, 引用, 综述]
+    required_kinds: [产出, AI日志, 拿来说明]
+    weight: 1
+  - id: C3
+    name_cn: 群内参与
+    name_en: Group Participation
+    due_date: "2026-11-08"
+    level_target: Bronze
+    signal_keywords: [C3, 群内, 参与, 发言, 讨论质量]
+    required_kinds: [产出, AI日志]
+    weight: 1
+  - id: C4
+    name_cn: 技能分享
+    name_en: Skill Sharing
+    due_date: "2026-11-15"
+    level_target: Silver
+    signal_keywords: [C4, 技能, skill, SKILL.md, 分享]
+    required_kinds: [产出, AI日志, 拿来说明]
+    weight: 1
+  - id: C5
+    name_cn: GitHub
+    name_en: GitHub Collaboration
+    due_date: "2026-11-22"
+    level_target: Silver
+    signal_keywords: [C5, GitHub, github, repo, 仓库, 开源, commit]
+    required_kinds: [产出, AI日志, 拿来说明]
+    weight: 1
+  - id: C6
+    name_cn: Web App
+    name_en: Web App Deployment
+    due_date: "2026-11-29"
+    level_target: Gold
+    signal_keywords: [C6, Web App, 部署, 前端, 网站, 上线, 域名]
+    required_kinds: [产出, AI日志, 拿来说明]
+    weight: 1
+  - id: C7
+    name_cn: 内容传播
+    name_en: Content Distribution
+    due_date: "2026-12-04"
+    level_target: Gold
+    signal_keywords: [C7, 内容传播, 公众号, 传播, 文章, 阅读量]
+    required_kinds: [产出, AI日志, 拿来说明]
+    weight: 1
+  - id: C8
+    name_cn: 真实项目落地
+    name_en: Real-World Project Execution
+    due_date: "2026-12-31"
+    level_target: Platinum
+    signal_keywords: [C8, 真实项目, 落地, 交付, 客户, proposal, AAR]
+    required_kinds: [proposal, demo, AI日志, 拿来说明, AAR]
+    weight: 2

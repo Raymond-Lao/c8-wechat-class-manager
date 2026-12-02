@@ -1,0 +1,217 @@
+{
+  "title": "Elite20 班级周报 · 第 7 周",
+  "generated_at": "2026-12-01T23:27:00+08:00",
+  "window": {
+    "since": "2026-11-24T23:27:00+08:00",
+    "until": "2026-12-01T23:27:00+08:00",
+    "days": 7
+  },
+  "kpi": {
+    "messages": 116,
+    "active_students": 17,
+    "total_students": 20,
+    "submissions": 15,
+    "complete_submissions": 13,
+    "qa_pairs": 7,
+    "avg_coverage": 0.725,
+    "overall_completion": 0.569
+  },
+  "by_intent": {
+    "social": 34,
+    "submission": 52,
+    "question": 8,
+    "answer": 14,
+    "discussion": 3,
+    "resource": 2,
+    "system": 1,
+    "announcement": 2
+  },
+  "completion": [
+    {
+      "challenge": "C1",
+      "name": "翻译",
+      "due": "2026-10-25",
+      "started": true,
+      "submitted": 17,
+      "complete": 17,
+      "incomplete": 0,
+      "coverage": 0.85
+    },
+    {
+      "challenge": "C2",
+      "name": "论文",
+      "due": "2026-11-01",
+      "started": true,
+      "submitted": 15,
+      "complete": 14,
+      "incomplete": 1,
+      "coverage": 0.7
+    },
+    {
+      "challenge": "C3",
+      "name": "群内参与",
+      "due": "2026-11-08",
+      "started": true,
+      "submitted": 17,
+      "complete": 17,
+      "incomplete": 0,
+      "coverage": 0.85
+    },
+    {
+      "challenge": "C4",
+      "name": "技能分享",
+      "due": "2026-11-15",
+      "started": true,
+      "submitted": 14,
+      "complete": 13,
+      "incomplete": 1,
+      "coverage": 0.65
+    },
+    {
+      "challenge": "C5",
+      "name": "GitHub",
+      "due": "2026-11-22",
+      "started": true,
+      "submitted": 16,
+      "complete": 15,
+      "incomplete": 1,
+      "coverage": 0.75
+    },
+    {
+      "challenge": "C6",
+      "name": "Web App",
+      "due": "2026-11-29",
+      "started": true,
+      "submitted": 13,
+      "complete": 11,
+      "incomplete": 2,
+      "coverage": 0.55
+    },
+    {
+      "challenge": "C7",
+      "name": "内容传播",
+      "due": "2026-12-04",
+      "started": false,
+      "submitted": 4,
+      "complete": 4,
+      "incomplete": 0,
+      "coverage": 0.2
+    },
+    {
+      "challenge": "C8",
+      "name": "真实项目落地",
+      "due": "2026-12-31",
+      "started": false,
+      "submitted": 0,
+      "complete": 0,
+      "incomplete": 0,
+      "coverage": 0.0
+    }
+  ],
+  "top_active": [
+    {
+      "name": "同学E",
+      "messages": 8,
+      "substantive": 8,
+      "answers": 1,
+      "score": 10
+    },
+    {
+      "name": "同学C",
+      "messages": 10,
+      "substantive": 8,
+      "answers": 0,
+      "score": 8
+    },
+    {
+      "name": "同学B",
+      "messages": 9,
+      "substantive": 8,
+      "answers": 0,
+      "score": 8
+    },
+    {
+      "name": "同学H",
+      "messages": 8,
+      "substantive": 7,
+      "answers": 0,
+      "score": 7
+    },
+    {
+      "name": "同学A",
+      "messages": 9,
+      "substantive": 6,
+      "answers": 0,
+      "score": 6
+    }
+  ],
+  "best_qa": [
+    {
+      "qa_id": "qa_0026",
+      "question_msg_id": "m00624",
+      "question": "部署到 Vercel 之后国内访问很慢，有什么替代方案？",
+      "asker_id": "wx_alias_018",
+      "asker_name": "同学R",
+      "asked_at": "2026-11-27T14:21:13+08:00",
+      "answer_msg_id": "m00625",
+      "answer": "可以换 Cloudflare Pages，或者用国内服务器 + 备案域名；先测速再决定。",
+      "answerer_id": "wx_staff_001",
+      "answerer_name": "教师1",
+      "answered_at": "2026-11-27T14:28:13+08:00",
+      "topic_tags": [
+        "Web App",
+        "部署",
+        "域名"
+      ],
+      "quality_score": 0.817,
+      "challenge_ref": "C6",
+      "latency_minutes": 7
+    },
+    {
+      "qa_id": "qa_0030",
+      "question_msg_id": "m00695",
+      "question": "请问 C8 的 demo 可以是本地跑的原型吗，必须部署吗？",
+      "asker_id": "wx_alias_013",
+      "asker_name": "同学M",
+      "asked_at": "2026-12-01T22:43:00+08:00",
+      "answer_msg_id": "m00697",
+      "answer": "本地能跑通的原型可以，但要有一段能复现的验证记录，最好有录屏。",
+      "answerer_id": "wx_staff_001",
+      "answerer_name": "教师1",
+      "answered_at": "2026-12-01T22:58:00+08:00",
+      "topic_tags": [
+        "真实项目落地",
+        "demo",
+        "部署"
+      ],
+      "quality_score": 0.811,
+      "challenge_ref": "C8",
+      "latency_minutes": 15
+    },
+    {
+      "qa_id": "qa_0025",
+      "question_msg_id": "m00619",
+      "question": "C6 需要做登录吗，还是静态页面也算？",
+      "asker_id": "wx_alias_019",
+      "asker_name": "同学S",
+      "asked_at": "2026-11-26T20:27:01+08:00",
+      "answer_msg_id": "m00620",
+      "answer": "静态页面算交付，但没有写操作的话价值有限，至少加一个表单。",
+      "answerer_id": "wx_staff_001",
+      "answerer_name": "教师1",
+      "answered_at": "2026-11-26T20:53:01+08:00",
+      "topic_tags": [
+        "Web App"
+      ],
+      "quality_score": 0.804,
+      "challenge_ref": "C6",
+      "latency_minutes": 26
+    }
+  ],
+  "alerts": {
+    "overdue": 30,
+    "claimed_no_file": 9,
+    "silent_student": 3,
+    "activity_drop": 3
+  }
+}
